@@ -1,0 +1,7 @@
+Muñeco anatómico 3D · El camino del hierro (El hierro no miente)
+
+Modelo anatómico: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+  https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+  Cambios: selección de músculos y huesos, reducción de detalle, retirada de parte de la aponeurosis del oblicuo externo
+  (sobre el recto abdominal) y del dorsal ancho (sobre los erectores), reparto en zonas y compresión.
+Visor: three.js r187 (MIT, LICENSE-three.txt) y el decodificador de meshoptimizer (MIT, LICENSE-meshoptimizer.txt).
