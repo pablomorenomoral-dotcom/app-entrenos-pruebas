@@ -1955,9 +1955,9 @@ body.conAuto{padding-bottom:calc(var(--abH,240px) + 90px + var(--safeB))}
 .lupaBtn{position:relative;flex:none;display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px 0 9px;border:1px solid #5a5f63;border-radius:99px;background:#26292b;color:#e6eaec;font:600 14px Roboto,system-ui,sans-serif;cursor:pointer}
 .lupaBtn::after{content:"";position:absolute;inset:-1px -6px -15px}.lupaBtn svg{width:18px;height:18px}.lupaBtn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .lupaBtn.on{color:#04222e;background:#dff5ff;border-color:#dff5ff}
-.lupa{position:fixed;left:0;top:0;z-index:10001;width:min(320px,80vw);border-radius:24px;background:#101214;box-shadow:0 0 0 2px #dff5ff,0 0 0 5px rgba(0,194,255,.35),0 22px 60px rgba(0,0,0,.7);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;opacity:0;transition:opacity .18s;outline:none;overflow:hidden}
+.lupa{position:fixed;left:0;top:0;z-index:10001;width:min(296px,74vw);border-radius:24px;background:#101214;box-shadow:0 0 0 2px #dff5ff,0 0 0 5px rgba(0,194,255,.35),0 22px 60px rgba(0,0,0,.7);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab;opacity:0;transition:opacity .18s;outline:none;overflow:hidden}
 .lupa.on{opacity:1}.lupa.mueve{cursor:grabbing}
-.lupaV{position:relative;height:clamp(150px,24vh,200px);overflow:hidden;background:var(--bg);border-radius:24px 24px 0 0}
+.lupaV{position:relative;height:clamp(134px,21vh,178px);overflow:hidden;background:var(--bg);border-radius:24px 24px 0 0}
 .lupaB{display:flex;align-items:center;gap:2px;height:46px;padding:0 4px;background:linear-gradient(180deg,#24282b,#15181a);color:#fff}
 .lupaB button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:#fff;font-size:22px;line-height:1}
 .lupaB button:active{background:rgba(255,255,255,.14)}.lupaB button:focus-visible{outline:2px solid #fff;outline-offset:-3px}
@@ -2057,3 +2057,62 @@ body:has(.sesbar.on){padding-bottom:calc(206px + var(--safeB))}body:has(.sesbar.
 .mlW h2:focus{outline:none}
 .diosC{box-shadow:inset 0 0 0 1px rgba(255,209,102,.35)}.diosB{color:#ffd166;font-size:.72em;font-weight:600;white-space:nowrap}
 .cmS{border:0;margin:10px 0;padding:0}.cmS legend{font-weight:700;padding:0}.cmS label{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:8px;margin:6px 0}
+/* ===== Gráficas nuevas (22/12/2026): un solo aspecto en toda la app ===== */
+.grafb{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;border-radius:14px;border:0;background:linear-gradient(180deg,#0f4a68,#0b3349);box-shadow:inset 0 0 0 1.5px rgba(0,194,255,.55);color:#fff;font:600 15px Roboto,sans-serif}
+.grafb svg{width:21px;height:21px;color:#8fe1ff}.grafb[aria-expanded=true]{box-shadow:inset 0 0 0 1.5px var(--blue),0 0 14px rgba(0,194,255,.28)}
+.graf{padding:14px 12px;border:0;border-radius:18px;background:linear-gradient(180deg,#1b1e20,#141617);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 10px 26px rgba(0,0,0,.3)}
+.graf .gtit,.gcT{margin:0;font:700 16px/1.25 Roboto,sans-serif;color:var(--ink);letter-spacing:0}.graf .gtit small{display:block;margin-top:2px;font-weight:400;font-size:13px;color:var(--steel)}
+.graf .gtop{margin-bottom:10px}
+.gmet{border:0;border-radius:12px;padding:3px;background:rgba(255,255,255,.07);gap:2px}.gmet button{border-radius:10px;padding:6px 13px;font-weight:600;color:var(--steel)}
+.gmet button[aria-pressed=true]{background:linear-gradient(180deg,#0a8fd1,#0071be);color:#fff;box-shadow:0 2px 10px rgba(0,140,220,.45)}
+.gmet button:focus-visible,.cfi:focus-visible,.riV:focus-visible,.lupaRiel button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* fichas de comparación */
+.cfs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.cfi{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;min-height:98px;padding:11px 12px;border:0;border-radius:14px;background:rgba(255,255,255,.055);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);color:var(--ink);font:400 13px/1.3 Roboto,sans-serif;text-align:left}
+button.cfi{cursor:pointer}button.cfi:disabled{cursor:default}
+.cfi.on{background:rgba(0,160,235,.13);box-shadow:inset 0 0 0 1.5px var(--blue),0 0 16px rgba(0,194,255,.2)}
+.cfT{font-weight:600;font-size:14px}.cfT small{display:block;font-weight:400;font-size:12.5px;color:var(--steel)}
+.cfP{display:flex;align-items:center;gap:5px;margin-top:auto;font:700 21px/1.15 Roboto,sans-serif;white-space:nowrap}.cfP i{font-style:normal;font-size:13px;font-weight:500}
+.cfD{color:#c3c9cc;font-size:12.5px;font-variant-numeric:tabular-nums}.cfV{margin-top:auto;color:var(--steel);font-size:13.5px}
+.gfl{width:12px;height:12px;flex:none;fill:currentColor}.cfi.up .cfP{color:#6fe7a8}.cfi.down .cfP{color:#ff9d94}.cfi.neu .cfP{color:#e6eaec}.cfi.neu .gfl{color:#8fe1ff}
+.gnota{margin:4px 2px 12px}.gnota b{color:var(--ink)}
+/* la caja de cada dibujo */
+.gcaja{margin-top:10px;padding:12px 10px 10px;border-radius:14px;background:rgba(255,255,255,.035)}.gcaja.plana{padding:6px 0 0;background:none}
+.gley{display:flex;flex-wrap:wrap;gap:4px 16px;margin:6px 0 2px;font-size:13px;color:#d6dbdd}.gley span{display:inline-flex;align-items:center;gap:7px}.gley .ky{width:12px;height:12px;border-radius:4px}.ky.kyh{background:linear-gradient(180deg,#5fd6ff,#0079c4)}.ky.kyr{background:linear-gradient(180deg,#8b959b,#4d5458)}
+.gsvg{touch-action:manipulation}.gsvg .gl{stroke:rgba(255,255,255,.08)}.gsvg .g0{stroke:rgba(255,255,255,.24)}
+.gsvg .gy,.gsvg .gx{fill:#a9b0b4;font:11.5px Roboto,sans-serif;font-variant-numeric:tabular-nums}.gsvg .gx.gact{fill:#8fe1ff;font-weight:700}
+.gsvg .gv{fill:#fff;font:700 13px Roboto,sans-serif;paint-order:stroke;stroke:#17191b;stroke-width:3.5px;stroke-linejoin:round}
+.gli{fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.gsvg .gli,.gfig .gli{filter:drop-shadow(0 2px 5px rgba(0,0,0,.45))}.gli.ghueco{stroke-width:2;stroke-dasharray:2 6;opacity:.7;filter:none}
+.gmed{stroke:#cfd5d8;stroke-width:1.4;stroke-dasharray:6 4;opacity:.75}.gmt{fill:#d6dbdd;font:600 11.5px Roboto,sans-serif;paint-order:stroke;stroke:#17191b;stroke-width:3px}
+.gfig .gmt{stroke:#2b2d2b}.gpt{stroke:#17191b;stroke-width:2}.gpt.gcurso{fill:#17191b;stroke-width:2.4}.ghalo{opacity:.25}
+.gba.gbh{filter:drop-shadow(0 0 7px rgba(0,170,240,.45))}
+.gdl{fill:#c3c9cc;font:600 11.5px Roboto,sans-serif;text-anchor:middle}.gdl.up{fill:#6fe7a8}.gdl.down{fill:#ff9d94}
+.ghit{fill:transparent;cursor:pointer}.ghit.on{fill:rgba(255,255,255,.055)}
+.gdet{min-height:2.7em;margin:4px 2px 0}
+.gres{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 4px}.gres div{padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.05)}.gres dt{font-size:13px;color:var(--steel)}.gres dd{margin:2px 0 0;font:700 19px/1.2 Roboto,sans-serif}.gres dd small{display:block;margin-top:1px;font-weight:400;font-size:12.5px;color:#c3c9cc}.gres dd.up{color:#6fe7a8}.gres dd.down{color:#ff9d94}
+/* entran con un movimiento corto solo al abrirlas o al cambiar de comparación; nunca mientras se escribe */
+.anim .gba{transform-box:fill-box;transform-origin:50% 100%;animation:gSube .5s cubic-bezier(.2,.8,.25,1)}.anim .gTrazo{animation:gTraza .7s ease-out}.anim.cfs .cfi{animation:gEntra .35s ease-out}
+@keyframes gSube{from{transform:scaleY(0)}}@keyframes gTraza{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes gEntra{from{opacity:.2;transform:translateY(5px)}}
+@media (prefers-reduced-motion:reduce){.anim .gba,.anim .gTrazo,.anim.cfs .cfi{animation:none}}
+/* seguimiento */
+.graf2{background:linear-gradient(180deg,#26292b,#1d2021)}.gfig .grid{stroke:rgba(255,255,255,.07)}.gfig .gax{fill:#a9b0b4}
+.gtip{border:0;border-radius:14px;padding:11px 13px;background:rgba(255,255,255,.055);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}.gtip i{height:10px;border-radius:3px}
+#gComp{margin-top:14px}.gcT{margin-bottom:6px}.gcTab{width:100%;border-collapse:separate;border-spacing:0 5px;font-size:13px}.gcTab thead th{padding:2px 4px;font-weight:500;font-size:12.5px;color:var(--steel);text-align:right;vertical-align:bottom}
+.gcTab tbody th,.gcTab td{padding:8px 5px;background:rgba(255,255,255,.05);vertical-align:middle}.gcTab tbody th{border-radius:10px 0 0 10px;padding-left:9px;font-weight:600;text-align:left}.gcTab td:last-child{border-radius:0 10px 10px 0;padding-right:9px}
+.gcTab tbody th div{display:flex;gap:7px}.gcTab tbody th i{flex:none;width:10px;height:10px;margin-top:3px;border-radius:3px}.gcTab small{display:block;font-weight:400;font-size:12px;color:#c3c9cc;white-space:nowrap}.gcTab td{text-align:right;font-variant-numeric:tabular-nums}.gcTab td b{display:inline-flex;align-items:center;gap:3px;font-weight:700;white-space:nowrap}.gcTab .gfl{width:9px;height:9px;color:#8fe1ff}.gcTab .no{color:var(--steel)}
+/* duraciones y saltados */
+.durB{position:relative;height:14px;border:0;border-radius:7px;background:rgba(255,255,255,.07);overflow:visible}.durB i{border-radius:7px;background:linear-gradient(90deg,#4d5458,#8b959b)}.durF.yo .durB i{background:linear-gradient(90deg,#0079c4,#5fd6ff);box-shadow:0 0 12px rgba(0,170,240,.45)}
+.durB em{position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px dashed #cfd5d8;opacity:.8}.durLey .ref{border-top-color:#cfd5d8}.durCmp .cfs{margin-bottom:14px}.durGraf .gx{text-anchor:middle}
+.dolSpark{width:132px;height:40px}.dolSpark line{stroke:rgba(255,255,255,.12)}
+/* ===== lupa: barra lateral para subir y bajar (solo con el entreno automático) ===== */
+.lupaRiel{position:fixed;right:max(4px,env(safe-area-inset-right));z-index:10002;display:flex;flex-direction:column;align-items:center;width:44px;padding:0;border-radius:22px;background:rgba(16,19,21,.92);box-shadow:inset 0 0 0 1.5px rgba(143,225,255,.38),0 8px 26px rgba(0,0,0,.55);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.lupaRiel[hidden]{display:none}
+.lupaRiel button{flex:none;width:44px;height:44px;padding:10px;border:0;border-radius:22px;background:none;color:#dff5ff}.lupaRiel button svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.lupaRiel button:active{background:rgba(0,194,255,.28)}
+.lupaRiel.arriba [data-ri="-1"],.lupaRiel.abajo [data-ri="1"]{opacity:.35}
+.riV{position:relative;flex:1;width:44px;min-height:60px;cursor:grab;outline-offset:-3px;border-radius:12px}.riV::before{content:"";position:absolute;left:50%;top:2px;bottom:2px;width:6px;margin-left:-3px;border-radius:3px;background:rgba(255,255,255,.14)}
+.riV i{position:absolute;left:9px;right:9px;top:0;border-radius:13px;background:linear-gradient(180deg,#5fd6ff,#0079c4);box-shadow:0 0 12px rgba(0,170,240,.5),inset 0 1px 0 rgba(255,255,255,.45)}
+.riV i::after{content:"";position:absolute;left:7px;right:7px;top:50%;height:10px;margin-top:-5px;border:solid rgba(255,255,255,.85);border-width:2px 0;box-sizing:border-box;background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,.85)) center/100% 2px no-repeat}
+.lupaRiel.coge .riV{cursor:grabbing}.lupaRiel.coge .riV i{background:linear-gradient(180deg,#a5eaff,#0a94df)}
+.lupaB button{width:40px}.lupaB .lupaAsa{gap:2px;font-size:14px;overflow:hidden}.lupaAsa svg{width:34px;height:24px}
+@media (max-width:340px){.lupaB button{width:36px}.lupaB .lupaAsa{font-size:13px}.lupaAsa svg{width:28px}}
+@media (max-width:359px){.gcTab{font-size:12.5px}.gcTab .gfl{display:none}.gcTab tbody th,.gcTab td{padding:8px 3px}.gcTab tbody th{padding-left:6px}.gcTab td:last-child{padding-right:6px}.gcTab tbody th div{gap:5px}.gcTab small{font-size:11.5px}}
