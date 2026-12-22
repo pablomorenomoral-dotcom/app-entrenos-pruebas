@@ -105,14 +105,6 @@
 .nAguaCab{display:flex;justify-content:space-between;align-items:baseline}
 .nAguaCab h3{font-size:20px}
 .nAguaCab p{margin:0;color:var(--mute);font-size:14px}.nAguaCab b{color:var(--ink);font:20px var(--brand)}
-.nVasos{display:flex;flex-wrap:wrap;gap:2px;margin:8px 0 4px}
-.nVaso{width:26px;height:34px;display:grid;place-items:center}
-.nVasoMas{align-self:center;font:600 13px "Roboto Condensed",sans-serif;color:#9fe6ff;margin-left:4px}
-.nVaso svg{width:20px;height:26px}
-.nVaso .vC{fill:none;stroke:#8d918d;stroke-width:1.6;stroke-linejoin:round}
-.nVaso .vA{fill:var(--nA);opacity:0;transform:scaleY(.2);transform-origin:50% 100%;transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1)}
-.nVaso.on .vA{opacity:1;transform:none}
-.nVaso.on .vC{stroke:#9fe6ff}
 .nAguaB{display:flex;gap:8px;align-items:center;margin-top:6px}
 .nAguaB .btn{margin:0;flex:1;min-height:46px;font-size:17px}
 
@@ -172,20 +164,10 @@
 /* ---- Tarjetas, hábitos, progreso ---- */
 .nCard{margin:0 0 14px;padding:14px;border-radius:var(--r);background:var(--nPanel);border:1px solid #474a47}
 .nCard h3{font-size:20px;margin:0 0 8px}
-.nPaso{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid #3c3e3c}
-.nCard h3+.nPaso{border-top:0}
-.nPaso>div:first-child{display:flex;flex-direction:column;min-width:0}
-.nPaso small{font-size:13px;color:var(--mute)}
-.nStep{display:flex;align-items:center;gap:4px;flex:none}
-.nStep output{min-width:58px;text-align:center;font:22px var(--brand);font-variant-numeric:tabular-nums}
-.nStep output small{font:500 12px Roboto,sans-serif;color:var(--mute)}
-.nSups{display:grid;gap:4px;margin:0 0 8px}
 .nSup,.nChk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
 .nSup input,.nChk input{width:22px;height:22px;accent-color:var(--blue);flex:none}
 .nChk.grande{align-items:flex-start;padding:6px 0}.nChk.grande input{margin-top:2px}
 .nCard textarea,.nForm input:not([type=checkbox]):not([type=radio]):not([type=range]),.nForm select,.nForm textarea,.nHMeta select{width:100%;min-height:46px;padding:10px 12px;border-radius:12px;border:1px solid #555855;background:#1f201f;color:var(--ink);font-size:16px}
-.nRachas{display:flex;flex-direction:column;gap:4px;margin:0 0 10px;font-size:14.5px}
-.nRachas b{font:20px var(--brand);color:var(--blue);margin-right:4px}
 .nTablaW{overflow-x:auto}
 .nTabla{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 .nTabla th,.nTabla td{padding:7px 6px;text-align:right;border-top:1px solid #3c3e3c}
@@ -447,17 +429,16 @@ nav.seis a svg{width:22px;height:22px}
  .nGrid3{grid-template-columns:1fr 1fr}
  .nSeg.cuatro button{font-size:12.5px}
  .nAdd{width:58px;min-height:58px;padding:0;border-radius:50%}.nAdd span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.nAdd svg{width:26px;height:26px}
- .nPaso{flex-wrap:wrap}.nPaso .nStep{margin-left:auto}
  .nRk{gap:8px}.nRkMas span{display:none}.nRkMas{width:44px;padding:0;justify-content:center}
 }
 @media (min-width:600px){.nHero{grid-template-columns:250px 1fr;padding:18px}.nKpis{grid-template-columns:repeat(4,1fr)}.nInfos{grid-template-columns:repeat(3,1fr)}}
 
 /* ---- Movimiento reducido y colores forzados ---- */
 @media (prefers-reduced-motion:reduce){
- .dArco,.nBar i,.nVaso .vA,.nutUndo,.nRowMas,.nTema summary::after{transition:none!important}
+ .dArco,.nBar i,.nutUndo,.nRowMas,.nTema summary::after{transition:none!important}
  .nSpin{animation-duration:2.4s}
 }
-@media (forced-colors:active){.dArco,.nBar i,.nVaso .vA{forced-color-adjust:none}}
+@media (forced-colors:active){.dArco,.nBar i{forced-color-adjust:none}}
 .nProg{height:10px;border-radius:6px;background:#151615;overflow:hidden;margin:6px 0}
 .nProg i{display:block;height:100%;width:0;background:var(--blue);transition:width .3s}
 .nEst{padding:10px 12px;border-radius:14px;background:#1b2e38;border:1px solid #2d5e78;margin:0 0 12px}
@@ -503,15 +484,6 @@ body.undoOn .nFab{transform:translateY(-64px)}
 .nCopSem button.hoy{border-color:var(--blue)}
 .nCopSem button.orig{opacity:.55;border-style:dashed}
 .nCopSem button:disabled small{font-size:10px}
-.nHabSem{display:grid;grid-template-columns:auto repeat(7,minmax(0,1fr));gap:6px 4px;align-items:center;font-size:13px}
-.nHabSem .h{font:600 12px "Roboto Condensed",sans-serif;color:var(--mute);text-align:center}
-.nHabSem .r{font:600 13px "Roboto Condensed",sans-serif;color:var(--mute);padding-right:6px}
-.nHabSem .p{justify-self:center;width:14px;height:14px;border-radius:50%;border:2px solid #5a5d5a}
-.nHabSem .p.m{background:linear-gradient(90deg,var(--blue) 50%,transparent 50%);border-color:var(--blue)}
-.nHabSem .p.l{background:var(--blue);border-color:var(--blue)}
-.nHabSem .p.f{border-style:dotted;opacity:.5}
-.nHabSem .on{color:var(--blue)}
-.nHabLey{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--mute);margin:10px 0 0}.nHabLey i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid var(--blue);margin-right:4px;vertical-align:-1px}.nHabLey i.l{background:var(--blue)}.nHabLey i.m{background:linear-gradient(90deg,var(--blue) 50%,transparent 50%)}
 .nSugT{margin-top:6px}
 .nTarj{gap:10px 12px;padding:12px 14px;border-color:#5a5d5a;background:radial-gradient(120% 120% at 0% 0%,#3a3c3a,#2a2c2a)}
 .nTarjA .nTarjD2{display:flex;align-items:center;gap:12px}
@@ -554,7 +526,6 @@ body.undoOn .nFab{transform:translateY(-84px)}
 .nAnillo .mPt{fill:var(--blue);stroke:none}
 .nSigue,.nEnlN{color:#e09a4e!important}
 .nPie .nLink{min-height:44px}
-.nHabSem .p:not(.l):not(.m):not(.f){background:none}.nHabSem .p.f{width:6px;height:6px;border:0;background:#5a5d5a;opacity:1}.nHabLey i:not(.l):not(.m){border-color:#8a8d8a}
 .nDia .dl,.nPesoN small,.nObjL dt,.nCopy,.nLeyenda small,.nKpis small{font-size:12.5px}
 @media (max-width:599px){.nAdd{width:58px;min-height:58px;padding:0;border-radius:50%}.nAdd span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.nAdd svg{width:26px;height:26px}}
 @media (max-width:360px){.nAtajos button{font-size:12.5px}}
@@ -632,3 +603,154 @@ body.undoOn .nFab{transform:translateY(-84px)}
 .nInfo .ifM svg{display:block;width:100%;height:100%;max-height:200px}
 @media (forced-colors:active){.ifS,.ifBar i,.ifPasos li::before{forced-color-adjust:none}}
 @media (max-width:359px){.ifFig .ifT{font-size:16.5px}.ifPasos .ifI{display:none}.ifSN{gap:12px}}
+
+/* ==================== Rediseño (22/12/2026): el lenguaje del entreno ====================
+   De «Entreno» se toma: la luz azul que entra por la esquina, el borde encendido en lo que toca ahora y los botones de metal.
+   Lo propio de Nutrición: la barra que se carga con los hábitos, el bidón que se llena y la línea de las tomas del día. */
+.nut{--luz:radial-gradient(120% 130% at 0% 0%,rgba(0,194,255,.13),transparent 58%);--acero2:linear-gradient(180deg,#303331,#222423);--bord:#4b504d}
+.nCard,.nAgua,.nPeso,.nIng,.nConsejo,.nTema,.nHoyC,.nCierre,.nSem{background:var(--luz),var(--acero2);border:1px solid var(--bord);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 8px 22px rgba(0,0,0,.22)}
+.nCard{padding:16px;border-radius:18px}
+.nCard h3{display:flex;align-items:center;gap:10px;font:400 23px/1.15 var(--brand);color:#f1f2f1;margin:0 0 10px}
+.nIcT{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:linear-gradient(180deg,#12465e,#0c2836);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 1px rgba(0,194,255,.35);color:#8fe6ff}
+.nIcT svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nIcT.v{background:linear-gradient(180deg,#4a5119,#262a10);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 1px rgba(195,207,78,.4);color:#e2ec84}
+.nCuenta{margin-left:auto;padding:4px 11px;border-radius:999px;font:600 14px "Roboto Condensed",sans-serif;color:#d6d9d6;background:#171817;box-shadow:inset 0 0 0 1px #4b504d;font-variant-numeric:tabular-nums;white-space:nowrap}
+.nCuenta.ok{color:#04222e;background:linear-gradient(180deg,#5fdcff,#00a6e6);box-shadow:0 0 14px rgba(0,194,255,.45)}
+.nCuenta.v.ok{color:#23270a;background:linear-gradient(180deg,#dbe66b,#a9b73a);box-shadow:0 0 14px rgba(195,207,78,.4)}
+/* pestañas y selectores, como «Semana | Calendario» */
+.nTabs button.on,.nSeg button.on{background:linear-gradient(180deg,#0a74b3,#005a99);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 14px rgba(0,113,190,.35)}
+.nGuiaNav button.on{background:linear-gradient(180deg,#0a74b3,#005a99);color:#fff;border-color:rgba(0,194,255,.55)}
+.nDia.on{background:linear-gradient(180deg,rgba(0,194,255,.24),rgba(0,113,190,.12));border-color:rgba(0,194,255,.7);box-shadow:0 0 16px rgba(0,194,255,.22)}
+.nSemCab b{font-size:22px}
+/* el disco y la barra, en el escenario iluminado del cronómetro */
+.nHero{background:radial-gradient(120% 140% at 0% 0%,rgba(0,194,255,.2),transparent 58%),linear-gradient(180deg,#26292a,#1a1b1d);border:1px solid rgba(0,194,255,.5);box-shadow:0 14px 34px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.07)}
+.nProt{background:#141516;border-color:#3d4241}
+.nBar{background:#0f1010;box-shadow:inset 0 1px 2px rgba(0,0,0,.6)}
+.nBar i{background-image:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0) 55%)}
+.nMac b{font:20px/1 var(--brand)}
+/* Tu barra de hoy */
+.nHeroH{gap:0;padding:16px 16px 14px;text-align:center}
+.nHeroH h3{margin:0;font:26px/1.1 var(--brand);color:#f4f5f4}
+.nHeroH>p{margin:3px 0 8px;font-size:15px;color:#cfd6d9}
+.nBH{display:block;width:100%;max-width:440px;margin:0 auto}
+.bV{fill:#151617;stroke:#565b5e;stroke-width:1.5;stroke-dasharray:4 4}
+.bL{stroke:none}.bL.a{fill:var(--nA)}.bL.v{fill:var(--nV)}.bL.s{fill:var(--nP)}
+.bR{stroke:#fff;stroke-opacity:.22;stroke-width:3;stroke-linecap:round}
+.bC{fill:#c9ced1;transition:x .5s cubic-bezier(.2,.8,.2,1)}
+.nBH.lleno .bV{stroke-dasharray:none;stroke:rgba(255,255,255,.35)}
+.nBH.lleno{filter:drop-shadow(0 0 14px rgba(0,194,255,.45))}
+.nBhL{list-style:none;margin:10px 0 0;padding:0;display:flex;gap:8px}
+.nBhL li{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;padding:9px 4px 8px;border-radius:12px;background:#121314;border-top:3px solid var(--c)}
+.nBhL .a{--c:var(--nA)}.nBhL .v{--c:var(--nV)}.nBhL .s{--c:var(--nP)}
+.nBhL span{font:600 13px "Roboto Condensed",sans-serif;color:#cfd2cf}
+.nBhL b{font:24px/1.15 var(--brand);font-weight:400;color:#fff;font-variant-numeric:tabular-nums}
+.nBhL small{font-size:12.5px;color:#aeb3b0}
+/* El bidón */
+.nAgua{display:flex;gap:16px;align-items:center;padding:14px 16px;border-radius:18px}
+.nAgua.ok{border-color:rgba(0,194,255,.6)}
+.nBidon{flex:none;width:86px}.nBidon svg{display:block;width:100%;height:auto;overflow:visible}
+.bdV{fill:#121314}.bdB{fill:none;stroke:#aeb6ba;stroke-width:2.5}.bdT{fill:#3a3e40;stroke:#aeb6ba;stroke-width:2;stroke-linejoin:round}.bdM{stroke:#fff;stroke-opacity:.45;stroke-width:2;stroke-linecap:round}
+.bdN{transform:translateY(var(--y));animation:nSube .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes nSube{from{transform:translateY(var(--y0))}}
+.ola{fill:url(#aGr);animation:nOla 2.4s linear 2}.ola.o2{fill:#9deaff;opacity:.55;animation-duration:4.6s;animation-iteration-count:1;animation-direction:reverse;transform:translateY(-3px)}
+@keyframes nOla{from{transform:translateX(0)}to{transform:translateX(40px)}}
+.nAguaX{flex:1;min-width:0}.nAguaX h3{margin:0;font:21px/1.1 var(--brand);color:#f1f2f1}
+.nAguaN{margin:2px 0 0;font-size:15px;color:#cfd2cf}.nAguaN b{font:34px/1.05 var(--brand);font-weight:400;color:#fff;font-variant-numeric:tabular-nums}
+.nAguaX .fine{margin:2px 0 0}
+.nAguaB{margin-top:10px}.nAguaB .nChipB{min-height:48px}
+/* Verdura */
+.nHojas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.nHojas i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#151617;box-shadow:inset 0 0 0 2px #4d514e;color:#6f7471}
+.nHojas svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nHojas i.on{background:radial-gradient(circle at 35% 28%,#e6f07c,var(--nV) 45%,#7f8a27);color:#23270a;box-shadow:0 0 12px rgba(195,207,78,.35)}
+.nVerMas{background:linear-gradient(180deg,#a5b233,#6e7820);border-color:#d3df62;color:#14170a;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 22px rgba(110,120,32,.28)}
+/* Suplementos: la línea del día */
+.nLin{list-style:none;margin:2px 0 10px;padding:0}
+.nLin>li{position:relative;display:flex;gap:12px;padding:0 0 14px}
+.nLin>li:not(:last-child)::before{content:"";position:absolute;left:18px;top:38px;bottom:0;width:2px;background:#4b504d}
+.nLin>li.ok:not(:last-child)::before{background:var(--blue)}
+.nLinI{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#1a1c1c;box-shadow:inset 0 0 0 2px #5b605d;color:#c9ccc9}
+.nLinI svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nLin .sig .nLinI{color:#dff7ff;box-shadow:inset 0 0 0 2px var(--blue),0 0 14px rgba(0,194,255,.5)}
+.nLin .ok .nLinI{background:linear-gradient(180deg,#00c2ff,#0077c2);color:#04222e;box-shadow:none}.nLin .ok .nLinI svg{stroke-width:3}
+.nLin>li>div{flex:1;min-width:0}
+.nLinT{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;min-height:38px;margin:0;font:600 16px "Roboto Condensed",sans-serif;color:#e3e6e3}
+.nSig{padding:2px 10px;border-radius:999px;font:700 12.5px "Roboto Condensed",sans-serif;color:#04222e;background:linear-gradient(180deg,#5fdcff,#00a6e6)}
+.nToma{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;margin:0 0 6px;padding:8px 12px;border-radius:14px;border:1px solid #4b504d;background:#191a1b;color:var(--ink);text-align:left}
+.nToma b{flex:1;min-width:0;font-weight:500;font-size:16px;line-height:1.25;overflow-wrap:anywhere}
+.nTk{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 2px #7d827f;color:transparent}
+.nTk svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.nDos{flex:none;max-width:45%;padding:4px 10px;border-radius:9px;background:#33261a;color:#ffd7ae;font:600 14.5px "Roboto Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.nToma.on{border-color:rgba(0,194,255,.55);background:linear-gradient(90deg,rgba(0,194,255,.2),rgba(0,194,255,.05))}
+.nToma.on .nTk{background:var(--blue);color:#04222e;box-shadow:none}
+.nToma.ya .nTk{animation:nPop .38s cubic-bezier(.2,1.6,.4,1)}@keyframes nPop{from{transform:scale(.4)}}
+.nToma:disabled{opacity:1}.nToma:active:not(:disabled){transform:scale(.985)}
+.nSuel{margin:0 0 10px}.nSuel b{font-weight:600}
+.nTomas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 8px 6px 0}
+.nTomaC{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px 4px 6px;border-radius:999px;border:1px dashed #7a5326;background:#241d17;color:#f3e4d3;text-align:left;font-size:14px}
+.nTomaC i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#3a2b1d;color:#ffc58a}
+.nTomaC svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.nTomaC b{font-weight:600;color:#ffd7ae}.nTomaC small{display:block;font-size:12.5px;color:#cbbba9}
+.nTomaC.on{border:1px solid rgba(0,194,255,.55);background:#10303d;color:#dff7ff}.nTomaC.on i{background:var(--blue);color:#04222e}.nTomaC.on b,.nTomaC.on small{color:#c3efff}
+/* La semana, en columnas de discos */
+.nRachas{list-style:none;padding:0;display:grid;gap:8px;margin:0 0 14px}
+.nRachas li{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:12px;background:#151617}
+.nRachas b{flex:none;min-width:34px;text-align:center;font:28px/1 var(--brand);font-weight:400;margin:0;color:#7fe0ff}
+.nSemB{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.nSemB div{display:flex;flex-direction:column;align-items:center;gap:4px;padding:7px 3px 6px;border-radius:12px;background:#151617}
+.nSemB div.on{box-shadow:inset 0 0 0 1.5px var(--blue)}.nSemB .f{opacity:.5}
+.nSemB span{font:600 13px "Roboto Condensed",sans-serif;color:#c9ccc9}.nSemB small{font:600 13px "Roboto Condensed",sans-serif;color:var(--ink)}
+.nSemB i{width:100%;max-width:34px;height:13px;border-radius:4px;box-shadow:inset 0 0 0 1.5px #4d514e}
+.nSemB i.x{visibility:hidden}
+.nSemB .a.l,.nHabLey i.a{background:var(--nA);box-shadow:none}.nSemB .v.l,.nHabLey i.v{background:var(--nV);box-shadow:none}.nSemB .s.l,.nHabLey i.s{background:var(--nP);box-shadow:none}
+.nSemB .a.m{background:rgba(0,194,255,.34);box-shadow:none}.nSemB .v.m{background:rgba(195,207,78,.34);box-shadow:none}.nSemB .s.m{background:rgba(214,134,42,.38);box-shadow:none}
+.nHabLey{display:flex;flex-wrap:wrap;gap:4px 14px;margin:10px 0 0;font-size:13px;color:#c9ccc9}.nHabLey span{display:flex;align-items:center;gap:6px}.nHabLey i{width:14px;height:10px;border-radius:3px}
+/* Ingestas */
+.nIng{padding:8px 8px 10px 14px;border-radius:18px}
+.nIngI{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#171918;box-shadow:inset 0 0 0 1px #4b504d;color:#a6aba8}
+.nIngI svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nIng.con{border-color:#5c6a70}.nIng.con .nIngI{background:linear-gradient(180deg,#12465e,#0c2836);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 1px rgba(0,194,255,.4);color:#8fe6ff}
+.nIng h3{font-size:22px}
+.nIngK{font:18px/1 var(--brand);color:#f1f2f1}
+.nIngMas{background:linear-gradient(180deg,#0a74b3,#005a99);border-color:rgba(0,194,255,.55);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+/* Progreso */
+.nKpis>div{position:relative;overflow:hidden;background:var(--luz),var(--acero2);border-color:var(--bord);padding:14px 12px 12px}
+.nKpis>div::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--k,var(--blue))}
+.nKpis>div:nth-child(2){--k:var(--nP)}.nKpis>div:nth-child(3){--k:var(--nAcero)}.nKpis>div:nth-child(4){--k:var(--nA)}
+.nKpis b{font-size:30px;font-weight:400}.nKpis span,.nKpis small{font-size:13px;color:#c2c6c3}
+.nReparto{height:26px;border-radius:7px}
+.nGraf h3{margin-bottom:6px}
+/* Formulario de suplementos */
+.nChips2{display:flex;flex-wrap:wrap;gap:6px}
+.nChips2 button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #555855;background:#232524;color:#e3e6e3;font:500 14.5px Roboto,sans-serif}
+.nChips2 button.on{border-color:var(--blue);background:#10303d}
+.nTos,.nDsF{border:0;margin:6px 0 0;padding:0;min-width:0}.nTos legend,.nDsF legend{padding:0;margin:0 0 8px;font:20px/1.2 var(--brand);color:#f1f2f1}
+.nTo{display:grid;gap:10px;margin:0 0 10px;padding:12px;border-radius:14px;background:#1a1b1c;border:1px solid #4b504d}
+.nToA,.nToB{display:flex;gap:8px;align-items:flex-end}.nToA label,.nToB label{flex:1;min-width:0}.nToA .nIco{height:46px;flex:none}
+.nDs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.nDs button{min-height:46px;border-radius:12px;border:1px solid #555855;background:#1a1b1c;color:#a6aba8;font:700 16px "Roboto Condensed",sans-serif}
+.nDs button.on{border-color:rgba(0,194,255,.6);background:linear-gradient(180deg,#0a74b3,#005a99);color:#fff}
+.nDsF .fine{margin:6px 0 0}.nNotaS{margin:14px 0 0}
+.nSupLis{margin:0 0 14px}.nRowF{flex:none;color:#a6aba8}.nRowF svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2}
+.nHoja .btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+/* PDF */
+.nPdf{margin:4px 0 16px}.nPdf .pdfbtn svg{width:20px;height:20px}
+.nPdf2{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.nPdf2 .nChipB{flex:1;justify-content:center;white-space:nowrap}
+@media (max-width:360px){.nAgua{gap:12px;padding:14px 12px}.nBidon{width:70px}.nAguaN b{font-size:28px}.nBhL{gap:5px}.nBhL b{font-size:21px}.nHojas i{width:42px;height:42px}.nToB{flex-wrap:wrap}.nCard{padding:14px 12px}.nIngI{width:34px;height:34px}}
+@media (prefers-reduced-motion:reduce){.bdN,.ola,.nToma.ya .nTk{animation:none}.bC{transition:none}}
+@media (forced-colors:active){.bL,.nSemB i,.nHojas i.on,.ola{forced-color-adjust:none}.nToma.on,.nTomaC.on{outline:2px solid Highlight}}
+.nCard h3 label{font:inherit;color:inherit}
+.nDiaAcc+.nPdf{margin-top:18px}
+.nRestoS{margin-top:14px}
+.nPdf2 .nChipB{padding-left:8px;padding-right:8px}
+.nQuieto .btn::after,.nQuieto .pdfCard::after{animation:none}
+.nHeroH{display:block}
+.nHoyC h3,.nPeso h3{font:400 22px/1.15 var(--brand)}
+.nIngCab,.nCard h3{flex-wrap:wrap}.nIngCab .nIngMas{flex:none}
+.nBhL{flex-wrap:wrap}.nBhL li{flex:1 1 0;min-width:min-content}
+.nToma{flex-wrap:wrap}.nToma b{flex:1 1 4em}.nDos{max-width:100%;margin-left:auto}
+.gX,.gMetaT{font-size:13px}
+@media (max-width:360px){.gX,.gMetaT{font-size:16px}.nDs{grid-template-columns:repeat(4,minmax(0,1fr))}.nToA{flex-wrap:wrap}.nToA label:first-child{flex:0 0 100%}.nToma{gap:8px;padding:8px 9px}.nDos{padding:4px 7px}}
+.nIngMas{margin-left:8px}
+.nToE{margin:6px 0 0;font-size:14px;color:#8fe1ff}.nToE:empty{display:none}
+.nDiaAcc+section,.nDiaAcc+.nHoyC,.nDiaAcc+.nPeso{margin-top:16px}

@@ -2172,3 +2172,6 @@ button.cfi{cursor:pointer}button.cfi:disabled{cursor:default}
 .vacA svg{flex:none;width:28px;height:28px;color:#5fd6ff}.vacA b{display:block;font-size:17px}.vacA small{display:block;color:var(--steel);font-size:14px;line-height:1.35}
 .vacA:active{transform:scale(.99)}.vacP{margin-top:14px}
 @media (min-width:640px){.vacG{grid-template-columns:1fr 1fr}}
+
+/* lupa: el dedo es de la lupa, también dentro de la ventana (22/12/2026) */
+.lupa *{touch-action:none}
