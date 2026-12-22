@@ -2047,3 +2047,13 @@ body:has(.sesbar.on){padding-bottom:calc(206px + var(--safeB))}body:has(.sesbar.
 .autobar .abSec .volver{flex:0 0 auto;min-height:44px;padding:0 12px;background:#eaf6ff;color:#06263c;font-size:14.5px;font-weight:600}
 .aSemana{margin-top:8px}#sesD{font-size:12.5px;color:var(--steel)}.sesbar .ir i{flex:none}.vyt a{display:inline-block;padding:8px 6px;margin:-8px 0}
 .anat-pregunta{margin:0 0 6px;font-size:16px;font-weight:600;color:var(--ink)}
+/* ---- «Deja listo este móvil» y cliente «Dios» (22/12/2026) ---- */
+.mlI{margin:12px 0;padding:14px;border-radius:16px;background:rgba(0,0,0,.2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.mlI h3{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 4px;font-size:19px}.mlI p{margin:6px 0}.mlI .btn{margin-top:8px}
+.mlComo{margin-top:6px}.mlComo>summary{display:flex;align-items:center;min-height:44px;color:#8fdcff;font-weight:600;font-size:15px;cursor:pointer}.mlComo>summary::marker{content:""}.mlComo>summary::-webkit-details-marker{display:none}.mlComo>summary::before{content:"›";width:18px;font-size:20px;transition:transform .2s;transform-origin:35% 55%}.mlComo[open]>summary::before{transform:rotate(90deg)}
+.mlW .ipasos{margin:4px 0;padding-left:22px}.mlW .ipasos li{margin:6px 0}.mlDos{grid-template-columns:repeat(2,1fr)!important}.mlPie{text-align:center}.mlI .btn.mini,.mlI .seg button{min-height:44px}
+.mesos .meso .mform[hidden]{display:none}
+#gmL .mesos{margin-top:14px}
+.mlW h2:focus{outline:none}
+.diosC{box-shadow:inset 0 0 0 1px rgba(255,209,102,.35)}.diosB{color:#ffd166;font-size:.72em;font-weight:600;white-space:nowrap}
+.cmS{border:0;margin:10px 0;padding:0}.cmS legend{font-weight:700;padding:0}.cmS label{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:8px;margin:6px 0}
