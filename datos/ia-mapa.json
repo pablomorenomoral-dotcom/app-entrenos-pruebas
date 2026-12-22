@@ -1,0 +1,2113 @@
+{
+"v": "2026-12-17+2026-12-17.2",
+"nota": "Clase del modelo de fotos (vendor/ia/clases.json, campo «clase») → alimentos de alimentos.json, del más probable al menos. Clases sin entrada: la app ofrece «Buscar a mano» con el nombre en español. Generado por /home/claude/nut/ia/generar_mapa.py.",
+"modelo": "aiy-food-v1",
+"clases": {
+"acquacotta": [
+"sopa-verduras"
+],
+"afghani-burger": [
+"hamburguesa-completa",
+"hamburguesa-queso"
+],
+"agedashi-dofu": [
+"tofu"
+],
+"ajoblanco": [
+"almendras",
+"pan-blanco",
+"aceite-oliva-virgen-extra"
+],
+"al-pastor": [
+"tortilla-maiz",
+"cerdo-paleta"
+],
+"almond-biscuit": [
+"galletas-mantequilla"
+],
+"aloo-gobi": [
+"coliflor-cocida",
+"patata-cocida"
+],
+"aloo-paratha": [
+"pan-pita",
+"patata-cocida"
+],
+"ambrosia": [
+"macedonia-fruta-fresca"
+],
+"american-chop-suey": [
+"macarrones-bolonesa"
+],
+"american-fried-rice": [
+"arroz-tres-delicias"
+],
+"american-goulash": [
+"macarrones-bolonesa"
+],
+"ammonia-cookie": [
+"cookies"
+],
+"andouille": [
+"salchicha-fresca-cocinada"
+],
+"angel-food-cake": [
+"bizcocho"
+],
+"apple-cake": [
+"tarta-manzana",
+"bizcocho"
+],
+"apple-crisp": [
+"tarta-manzana"
+],
+"apple-pie": [
+"tarta-manzana"
+],
+"apple-strudel": [
+"tarta-manzana"
+],
+"arros-negre": [
+"paella",
+"calamar"
+],
+"arrosticini": [
+"cordero-chuleta-plancha"
+],
+"arroz-a-la-cubana": [
+"arroz-blanco-cocido",
+"huevo-plancha",
+"tomate-frito"
+],
+"arroz-con-pollo": [
+"arroz-blanco-cocido",
+"pollo-asado"
+],
+"ayam-bakar": [
+"pollo-asado"
+],
+"baba-ghanoush": [
+"berenjena-asada",
+"tahini"
+],
+"bacalhau": [
+"bacalao-desalado"
+],
+"bacalhau-a-bras": [
+"bacalao-desalado",
+"patatas-fritas",
+"huevo-revuelto"
+],
+"bacalhau-a-gomes-de-sa": [
+"bacalao-desalado",
+"patata-cocida",
+"huevo-cocido"
+],
+"bacalhau-com-natas": [
+"bacalao-desalado",
+"patatas-gratinadas"
+],
+"bacon": [
+"bacon"
+],
+"bagel-dog": [
+"perrito-caliente"
+],
+"baked-potato": [
+"patata-asada"
+],
+"baklava": [
+"frutos-secos-mezcla",
+"miel"
+],
+"banana-pudding": [
+"platano",
+"natillas"
+],
+"banana-split": [
+"helado",
+"platano"
+],
+"barbacoa": [
+"carne-guisada"
+],
+"beef-ball": [
+"albondigas"
+],
+"beef-bourguignon": [
+"carne-guisada"
+],
+"beef-chow-fun": [
+"fideos-arroz-cocidos"
+],
+"beef-noodle-soup": [
+"fideos-orientales",
+"caldo-cocido"
+],
+"beef-stroganoff": [
+"carne-guisada",
+"nata-cocinar"
+],
+"beignet": [
+"donut"
+],
+"berliner": [
+"donut"
+],
+"bibimbap": [
+"arroz-blanco-cocido",
+"huevo-plancha",
+"verduras-wok"
+],
+"bisque": [
+"sopa-pescado"
+],
+"bistek": [
+"ternera-filete-plancha"
+],
+"black-and-white-cookie": [
+"cookies"
+],
+"black-forest-gateau": [
+"tarta-chocolate"
+],
+"black-pepper-crab": [
+"buey-mar"
+],
+"black-pudding": [
+"morcilla",
+"morcilla-plancha"
+],
+"blondie": [
+"brownie"
+],
+"blt": [
+"bacon",
+"lechuga",
+"pan-molde"
+],
+"bob-chorba": [
+"alubias-blancas-cocidas"
+],
+"boerewors": [
+"salchicha-fresca-cocinada"
+],
+"bolillo": [
+"pan-blanco"
+],
+"bologna-sausage": [
+"mortadela"
+],
+"borek": [
+"hojaldre-carne"
+],
+"boston-baked-beans": [
+"alubias-tomate"
+],
+"boston-cream-doughnut": [
+"donut-chocolate"
+],
+"botifarra": [
+"salchicha-fresca-cocinada"
+],
+"bouillabaisse": [
+"sopa-pescado"
+],
+"brandade": [
+"bacalao-desalado",
+"pure-patata"
+],
+"bratwurst": [
+"salchicha-fresca-cocinada"
+],
+"breakfast-burrito": [
+"tortilla-trigo",
+"huevo-revuelto"
+],
+"breakfast-sandwich": [
+"huevo-plancha",
+"bacon",
+"pan-molde"
+],
+"breakfast-sausage": [
+"salchicha-fresca-cocinada"
+],
+"buffalo-burger": [
+"hamburguesa-completa",
+"hamburguesa-queso"
+],
+"buffalo-wing": [
+"pollo-alitas"
+],
+"bulgogi": [
+"ternera-filete-plancha"
+],
+"bundt-cake": [
+"bizcocho"
+],
+"burmese-tofu": [
+"tofu"
+],
+"burnt-ends": [
+"carne-guisada",
+"salsa-barbacoa"
+],
+"burrito": [
+"tortilla-trigo",
+"alubias-rojas-cocidas",
+"picada-vacuno-15-cocinada"
+],
+"butter-chicken": [
+"pollo-curry"
+],
+"butter-cookie": [
+"galletas-mantequilla"
+],
+"cabbage-roll": [
+"col-cocida",
+"picada-vacuno-15-cocinada"
+],
+"cabbage-soup": [
+"sopa-verduras"
+],
+"cacik": [
+"salsa-yogur",
+"pepino"
+],
+"cafe-liegeois": [
+"cafe",
+"helado"
+],
+"caldeirada": [
+"sopa-pescado"
+],
+"caldo-de-pollo": [
+"caldo-pollo",
+"sopa-pollo-fideos"
+],
+"caldo-gallego": [
+"alubias-blancas-cocidas",
+"caldo-cocido",
+"col-cocida"
+],
+"calf-s-liver-and-bacon": [
+"higado-ternera-cocinado",
+"bacon"
+],
+"california-style-pizza": [
+"pizza",
+"pizza-margarita"
+],
+"candied-almonds": [
+"garrapinadas"
+],
+"cantonese-seafood-soup": [
+"sopa-pescado"
+],
+"caparrones": [
+"alubias-rojas-cocidas",
+"alubias-con-embutido"
+],
+"caponata": [
+"berenjena-asada",
+"pisto"
+],
+"caprese-salad": [
+"tomate",
+"mozzarella"
+],
+"caramel": [
+"caramelos"
+],
+"carbonade-flamande": [
+"carne-guisada"
+],
+"carbonara": [
+"pasta-carbonara"
+],
+"carne-asada": [
+"ternera-filete-plancha"
+],
+"carnitas": [
+"cerdo-paleta"
+],
+"cassoulet": [
+"alubias-con-embutido"
+],
+"castella": [
+"bizcocho"
+],
+"cecina": [
+"cecina"
+],
+"cevapi": [
+"picada-vacuno-15-cocinada"
+],
+"ceviche": [
+"pescado-blanco-cocinado",
+"limon"
+],
+"cha-gio": [
+"rollito-primavera"
+],
+"chahan": [
+"arroz-tres-delicias"
+],
+"challah": [
+"brioche"
+],
+"chana-masala": [
+"garbanzos-cocidos"
+],
+"char-kway-teow": [
+"fideos-arroz-cocidos"
+],
+"char-siu": [
+"cerdo-lomo-asado"
+],
+"cheese-dog": [
+"perrito-caliente"
+],
+"cheese-fries": [
+"patatas-fritas",
+"cheddar"
+],
+"cheese-sandwich": [
+"sandwich-mixto",
+"queso-lonchas"
+],
+"cheeseburger": [
+"hamburguesa-queso"
+],
+"cheesecake": [
+"tarta-queso"
+],
+"cheesesteak": [
+"ternera-filete-plancha",
+"pan-blanco"
+],
+"chicago-style-hot-dog": [
+"perrito-caliente"
+],
+"chicago-style-pizza": [
+"pizza",
+"pizza-margarita"
+],
+"chicken-a-la-king": [
+"pollo-pechuga",
+"bechamel"
+],
+"chicken-and-waffles": [
+"pollo-empanado",
+"gofre"
+],
+"chicken-curry": [
+"pollo-curry"
+],
+"chicken-fingers": [
+"pollo-empanado",
+"nuggets"
+],
+"chicken-francaise": [
+"pollo-pechuga-plancha"
+],
+"chicken-fried-steak": [
+"pollo-empanado"
+],
+"chicken-karahi": [
+"pollo-curry"
+],
+"chicken-maryland": [
+"pollo-empanado"
+],
+"chicken-nugget": [
+"nuggets"
+],
+"chicken-paprikash": [
+"pollo-curry"
+],
+"chicken-sandwich": [
+"pollo-pechuga-plancha",
+"pan-hamburguesa"
+],
+"chili-burger": [
+"hamburguesa-completa",
+"hamburguesa-queso"
+],
+"chili-con-carne": [
+"chili"
+],
+"chili-dog": [
+"perrito-caliente"
+],
+"chilli-crab": [
+"buey-mar"
+],
+"chinese-noodles": [
+"fideos-orientales"
+],
+"chinese-sausage": [
+"salchicha-fresca-cocinada"
+],
+"chips-and-dip": [
+"patatas-chips"
+],
+"chistorra": [
+"chorizo"
+],
+"chocolate-brownie": [
+"brownie"
+],
+"chocolate-chip-cookie": [
+"cookies"
+],
+"chocolate-covered-bacon": [
+"bacon",
+"chocolate-leche"
+],
+"chocolate-pudding": [
+"natillas-chocolate",
+"mousse-chocolate"
+],
+"chole-bhature": [
+"garbanzos-cocidos"
+],
+"chorizo": [
+"chorizo",
+"chorizo-lonchas"
+],
+"chow-mein": [
+"fideos-salteados"
+],
+"churrasco": [
+"entrecot-plancha"
+],
+"churro": [
+"churros"
+],
+"ciabatta-bacon-cheeseburger": [
+"hamburguesa-completa",
+"hamburguesa-queso"
+],
+"cilbir": [
+"huevo-poche",
+"yogur-griego"
+],
+"cincinnati-chili": [
+"chili",
+"pasta-cocida"
+],
+"cinnamon-roll": [
+"bollo-leche"
+],
+"clam-chowder": [
+"sopa-pescado",
+"almejas-cocidas"
+],
+"clams-casino": [
+"almejas-cocidas"
+],
+"club-sandwich": [
+"sandwich-mixto",
+"pollo-pechuga-plancha"
+],
+"cobb-salad": [
+"lechuga",
+"pollo-pechuga-plancha",
+"huevo-cocido"
+],
+"cochinita-pibil": [
+"cerdo-paleta"
+],
+"cocido-lebaniego": [
+"garbanzos-cocidos",
+"caldo-cocido"
+],
+"cocido-madrileno": [
+"garbanzos-cocidos",
+"caldo-cocido",
+"carne-guisada"
+],
+"cocido-montanes": [
+"alubias-con-embutido",
+"col-cocida"
+],
+"coconut-rice": [
+"arroz-blanco-cocido"
+],
+"coleslaw": [
+"col-cruda",
+"mayonesa"
+],
+"coney-island-hot-dog": [
+"perrito-caliente"
+],
+"congee": [
+"arroz-blanco-cocido"
+],
+"consomme": [
+"caldo-cocido"
+],
+"coq-au-vin": [
+"pollo-asado"
+],
+"cordon-bleu": [
+"cordon-bleu",
+"san-jacobo"
+],
+"corn-cookie": [
+"cookies"
+],
+"corn-crab-soup": [
+"sopa-pescado",
+"maiz-dulce"
+],
+"corn-dog": [
+"perrito-caliente"
+],
+"cornbread": [
+"pan-blanco"
+],
+"cornish-game-hen": [
+"pollo-asado"
+],
+"couscous": [
+"cuscus-cocido",
+"cuscus-pollo"
+],
+"cowboy-beans": [
+"alubias-tomate"
+],
+"crab-cake": [
+"buey-mar"
+],
+"crab-louie": [
+"buey-mar",
+"lechuga"
+],
+"creamed-corn": [
+"maiz-dulce"
+],
+"creme-brulee": [
+"crema-catalana"
+],
+"creme-caramel": [
+"flan"
+],
+"crepe": [
+"crepe",
+"crepe-chocolate"
+],
+"crispy-fried-chicken": [
+"pollo-empanado"
+],
+"croquette": [
+"croquetas-patata"
+],
+"cuban-sandwich": [
+"sandwich-mixto"
+],
+"cupcake": [
+"muffin",
+"magdalena"
+],
+"dal-bhat": [
+"lentejas-cocidas",
+"arroz-blanco-cocido"
+],
+"dal-makhani": [
+"lentejas-cocidas"
+],
+"delmonico-steak": [
+"entrecot-plancha"
+],
+"detroit-style-pizza": [
+"pizza",
+"pizza-margarita"
+],
+"devil-s-food-cake": [
+"tarta-chocolate"
+],
+"deviled-crab": [
+"buey-mar"
+],
+"deviled-egg": [
+"huevo-cocido",
+"mayonesa"
+],
+"dodger-dog": [
+"perrito-caliente"
+],
+"dolma": [
+"arroz-blanco-cocido"
+],
+"doughnut": [
+"donut",
+"donut-chocolate"
+],
+"duck-rice": [
+"arroz-blanco-cocido",
+"pato-magret"
+],
+"dulce-de-leche": [
+"dulce-leche"
+],
+"eclair": [
+"nata-montada",
+"chocolate-leche"
+],
+"egg-drop-soup": [
+"caldo-pollo",
+"huevo"
+],
+"eggplant-salad": [
+"berenjena-asada"
+],
+"eggs-benedict": [
+"huevo-poche",
+"jamon-cocido",
+"pan-tostado"
+],
+"elote": [
+"mazorca"
+],
+"empanada": [
+"hojaldre-carne"
+],
+"enchilada": [
+"tortilla-maiz",
+"pollo-asado"
+],
+"enormous-omelet-sandwich": [
+"tortilla-francesa",
+"pan-blanco"
+],
+"es-arroz": [
+"paella",
+"arroz-blanco-cocido"
+],
+"es-croquetas": [
+"croquetas-patata"
+],
+"es-ensalada-mixta": [
+"lechuga",
+"tomate",
+"atun-natural"
+],
+"es-filete-a-la-plancha": [
+"ternera-filete-plancha",
+"cerdo-chuleta-plancha",
+"entrecot-plancha"
+],
+"es-fruta-fresas": [
+"fresas"
+],
+"es-fruta-kiwi": [
+"kiwi"
+],
+"es-fruta-mandarina": [
+"mandarina"
+],
+"es-fruta-manzana": [
+"manzana"
+],
+"es-fruta-melocoton": [
+"melocoton"
+],
+"es-fruta-melon": [
+"melon-blanco"
+],
+"es-fruta-naranja": [
+"naranja"
+],
+"es-fruta-pera": [
+"pera"
+],
+"es-fruta-platano": [
+"platano"
+],
+"es-fruta-sandia": [
+"sandia"
+],
+"es-fruta-uvas": [
+"uvas",
+"uva-blanca",
+"uva-negra"
+],
+"es-garbanzos": [
+"garbanzos-cocidos",
+"caldo-cocido",
+"carne-guisada"
+],
+"es-huevo-frito": [
+"huevo-plancha"
+],
+"es-lentejas": [
+"lentejas-con-embutido",
+"lentejas-cocidas",
+"sopa-lentejas"
+],
+"es-pan": [
+"pan-blanco",
+"pan-rustico",
+"pan-integral"
+],
+"es-patatas-al-horno": [
+"patata-asada",
+"patatas-gajo"
+],
+"es-patatas-fritas": [
+"patatas-fritas"
+],
+"es-pescado-a-la-plancha": [
+"pescado-blanco-cocinado",
+"merluza-cocinada",
+"salmon-plancha"
+],
+"es-pollo-a-la-plancha": [
+"pollo-pechuga-plancha",
+"pollo-asado"
+],
+"es-salmorejo-gazpacho": [
+"salmorejo",
+"gazpacho"
+],
+"es-tortilla-de-patatas": [
+"tortilla-patatas"
+],
+"escalivada": [
+"berenjena-asada",
+"pimiento-rojo-asado",
+"cebolla-cocida"
+],
+"escalope": [
+"ternera-filete-plancha",
+"pan-rallado"
+],
+"escargot": [
+"caracoles"
+],
+"escudella-i-carn-d-olla": [
+"caldo-cocido",
+"garbanzos-cocidos",
+"carne-guisada"
+],
+"espetada": [
+"pinchos-cerdo"
+],
+"ezogelin-soup": [
+"sopa-lentejas"
+],
+"fabada-asturiana": [
+"alubias-con-embutido",
+"alubias-blancas-cocidas"
+],
+"fabes-con-almejas": [
+"alubias-blancas-cocidas",
+"almejas-cocidas"
+],
+"fajita": [
+"fajitas-pollo"
+],
+"falafel": [
+"falafel"
+],
+"fasolada": [
+"alubias-blancas-cocidas"
+],
+"fattoush": [
+"lechuga",
+"tomate",
+"pan-pita"
+],
+"feijoada": [
+"alubias-con-embutido"
+],
+"fideua": [
+"paella",
+"fideos-salteados"
+],
+"fish-ball": [
+"surimi"
+],
+"fish-head-curry": [
+"pescado-blanco-cocinado",
+"salsa-curry"
+],
+"fish-slice": [
+"pescado-blanco-cocinado"
+],
+"fisherman-s-soup": [
+"sopa-pescado"
+],
+"flaeskesteg": [
+"cerdo-lomo-asado"
+],
+"flammekueche": [
+"pizza",
+"bacon"
+],
+"flan": [
+"flan"
+],
+"foie-gras": [
+"foie-gras"
+],
+"fortune-cookie": [
+"galletas-mantequilla"
+],
+"french-onion-soup": [
+"cebolla-cocida",
+"caldo-verduras"
+],
+"french-toast": [
+"pan-molde",
+"huevo"
+],
+"frico": [
+"queso-semicurado"
+],
+"fried-chicken": [
+"pollo-empanado"
+],
+"fried-dough": [
+"churros"
+],
+"fried-eggplant": [
+"berenjena-asada"
+],
+"fried-fish": [
+"pescado-rebozado"
+],
+"fried-green-tomatoes": [
+"tomate"
+],
+"fried-ice-cream": [
+"helado"
+],
+"fried-plantain": [
+"platano"
+],
+"fried-rice": [
+"arroz-tres-delicias"
+],
+"fried-shrimp": [
+"gambas",
+"pescado-rebozado"
+],
+"frijoles-charros": [
+"alubias-rojas-cocidas"
+],
+"frikadeller": [
+"albondigas"
+],
+"frozen-banana": [
+"platano",
+"chocolate-leche"
+],
+"frozen-yogurt": [
+"yogur-sabores",
+"helado"
+],
+"fudge": [
+"caramelos"
+],
+"fuet": [
+"fuet"
+],
+"ful-medames": [
+"habas-cocidas"
+],
+"funeral-potatoes": [
+"patatas-gratinadas"
+],
+"funnel-cake": [
+"churros"
+],
+"garden-salad": [
+"lechuga",
+"tomate",
+"pepino"
+],
+"garlic-butter-shrimp": [
+"gambas"
+],
+"gazpacho": [
+"gazpacho"
+],
+"gazpachuelo": [
+"sopa-pescado",
+"mayonesa"
+],
+"german-chocolate-cake": [
+"tarta-chocolate"
+],
+"gheimeh": [
+"lentejas-cocidas",
+"carne-guisada"
+],
+"gigandes-plaki": [
+"alubias-tomate"
+],
+"gimbap": [
+"arroz-blanco-cocido",
+"alga-nori"
+],
+"gnocco-fritto": [
+"pan-blanco"
+],
+"gofio": [
+"harina-maiz"
+],
+"goi-cuon": [
+"rollito-primavera"
+],
+"golabki": [
+"col-cocida",
+"picada-vacuno-15-cocinada"
+],
+"goulash": [
+"carne-guisada"
+],
+"gratin-dauphinois": [
+"patatas-gratinadas"
+],
+"gravlax": [
+"salmon-ahumado"
+],
+"greek-salad": [
+"tomate",
+"pepino",
+"feta"
+],
+"green-bean-casserole": [
+"judias-verdes-cocidas"
+],
+"green-curry": [
+"pollo-curry"
+],
+"grits": [
+"polenta-cocida"
+],
+"gugelhupf": [
+"bizcocho"
+],
+"gyro": [
+"kebab"
+],
+"gyudon": [
+"arroz-blanco-cocido",
+"ternera-filete-plancha"
+],
+"hainanese-chicken-rice": [
+"pollo-asado",
+"arroz-blanco-cocido"
+],
+"hainanese-curry-rice": [
+"arroz-blanco-cocido",
+"pollo-curry"
+],
+"halva": [
+"tahini",
+"azucar"
+],
+"ham-and-cheese-sandwich": [
+"sandwich-mixto"
+],
+"hamburger": [
+"hamburguesa-completa",
+"hamburguesa-queso"
+],
+"harira": [
+"sopa-lentejas",
+"garbanzos-cocidos"
+],
+"hiyayakko": [
+"tofu-sedoso"
+],
+"hokkien-fried-rice": [
+"arroz-tres-delicias"
+],
+"home-fries": [
+"patatas-salteadas"
+],
+"hornazo": [
+"hojaldre-carne"
+],
+"hot-dog": [
+"perrito-caliente"
+],
+"hot-wiener": [
+"perrito-caliente"
+],
+"huachinango-a-la-veracruzana": [
+"pescado-blanco-cocinado",
+"tomate-frito"
+],
+"huevos-divorciados": [
+"huevo-plancha",
+"tortilla-maiz"
+],
+"huevos-rancheros": [
+"huevo-plancha",
+"tortilla-maiz"
+],
+"hummus": [
+"hummus"
+],
+"hyderabadi-biryani": [
+"arroz-basmati-cocido",
+"pollo-curry"
+],
+"ice-cream-cake": [
+"helado"
+],
+"ikan-goreng": [
+"pescado-rebozado"
+],
+"injera": [
+"pan-pita"
+],
+"italian-hot-dog": [
+"perrito-caliente"
+],
+"jalebi": [
+"churros"
+],
+"jamon": [
+"jamon-serrano",
+"jamon-curado"
+],
+"jamon-iberico": [
+"jamon-curado",
+"jamon-serrano"
+],
+"jamon-serrano": [
+"jamon-serrano"
+],
+"japanese-curry": [
+"arroz-blanco-cocido",
+"salsa-curry"
+],
+"jelly-bean": [
+"gominolas"
+],
+"johnny-marzetti": [
+"macarrones-bolonesa"
+],
+"jokai-bean-soup": [
+"alubias-blancas-cocidas"
+],
+"jujeh-kabab": [
+"pollo-pechuga-plancha"
+],
+"kai-yang": [
+"pollo-asado"
+],
+"karelian-pasty": [
+"hojaldre-carne"
+],
+"katsudon": [
+"arroz-blanco-cocido",
+"cerdo-lomo",
+"huevo"
+],
+"kaya-toast": [
+"pan-tostado",
+"mantequilla"
+],
+"khachapuri": [
+"pan-blanco",
+"queso-semicurado"
+],
+"kheer": [
+"arroz-con-leche"
+],
+"khichdi": [
+"lentejas-cocidas",
+"arroz-blanco-cocido"
+],
+"khubz": [
+"pan-pita"
+],
+"kielbasa": [
+"salchicha-fresca-cocinada"
+],
+"kimchi": [
+"col-china"
+],
+"kimchi-fried-rice": [
+"arroz-tres-delicias"
+],
+"king-cake": [
+"roscon"
+],
+"kladdkaka": [
+"tarta-chocolate"
+],
+"kofta": [
+"albondigas"
+],
+"kotlet-schabowy": [
+"cerdo-filete-pierna",
+"pan-rallado"
+],
+"kottbullar": [
+"albondigas"
+],
+"kulfi": [
+"helado"
+],
+"kung-pao-chicken": [
+"pollo-pechuga",
+"cacahuetes"
+],
+"kushari": [
+"lentejas-cocidas",
+"arroz-blanco-cocido",
+"pasta-cocida"
+],
+"lablabi": [
+"garbanzos-cocidos"
+],
+"lasagne": [
+"lasana",
+"lasana-verduras"
+],
+"lechazo": [
+"cordero-pierna-asada"
+],
+"lecso": [
+"pisto"
+],
+"leek-soup": [
+"crema-calabaza",
+"puerro-cocido"
+],
+"liver-and-onions": [
+"higado-ternera-cocinado",
+"cebolla-cocida"
+],
+"liver-pate": [
+"pate-higado"
+],
+"lo-mein": [
+"fideos-salteados"
+],
+"lobster-newberg": [
+"bogavante"
+],
+"lobster-roll": [
+"bogavante",
+"pan-hamburguesa"
+],
+"lobster-stew": [
+"langosta"
+],
+"london-broil": [
+"ternera-filete-plancha"
+],
+"luther-burger": [
+"hamburguesa-completa",
+"hamburguesa-queso"
+],
+"macaron": [
+"galletas-rellenas"
+],
+"macaroni-and-cheese": [
+"pasta-cocida",
+"queso-rallado-mezcla"
+],
+"macaroni-salad": [
+"ensalada-pasta"
+],
+"madeleine": [
+"magdalena"
+],
+"manakish": [
+"pan-pita"
+],
+"maple-bacon-donut": [
+"donut"
+],
+"mapo-doufu": [
+"tofu"
+],
+"marie-biscuit": [
+"galletas-maria"
+],
+"masgouf": [
+"pescado-blanco-cocinado"
+],
+"mashed-potato": [
+"pure-patata"
+],
+"mashed-pumpkin": [
+"calabaza-asada"
+],
+"massaman-curry": [
+"pollo-curry"
+],
+"meatball": [
+"albondigas-tomate",
+"albondigas"
+],
+"meatloaf": [
+"picada-vacuno-15-cocinada"
+],
+"menemen": [
+"huevo-revuelto",
+"tomate"
+],
+"merguez": [
+"salchicha-fresca-cocinada"
+],
+"michigan-hot-dog": [
+"perrito-caliente"
+],
+"milk-toast": [
+"pan-tostado",
+"leche-entera"
+],
+"mille-feuille": [
+"palmera"
+],
+"minestra-di-ceci": [
+"garbanzos-cocidos"
+],
+"minestrone": [
+"sopa-verduras"
+],
+"miso-soup": [
+"miso",
+"tofu"
+],
+"mission-burrito": [
+"tortilla-trigo",
+"arroz-blanco-cocido",
+"alubias-rojas-cocidas"
+],
+"mississippi-mud-pie": [
+"tarta-chocolate"
+],
+"mititei": [
+"picada-vacuno-15-cocinada"
+],
+"mollete": [
+"pan-blanco"
+],
+"monte-cristo-sandwich": [
+"sandwich-mixto"
+],
+"moravian-spice-cookies": [
+"cookies"
+],
+"mortadella": [
+"mortadela"
+],
+"moules-frites": [
+"mejillones-cocidos",
+"patatas-fritas"
+],
+"moussaka": [
+"moussaka"
+],
+"mozzarella-sticks": [
+"mozzarella",
+"pan-rallado"
+],
+"muesli": [
+"muesli",
+"yogur-natural"
+],
+"muffuletta": [
+"bocadillo-jamon-cocido"
+],
+"mutton-curry": [
+"carne-guisada",
+"salsa-curry"
+],
+"nachos": [
+"nachos"
+],
+"nasi-lemak": [
+"arroz-blanco-cocido",
+"huevo-cocido",
+"cacahuetes"
+],
+"neapolitan-pizza": [
+"pizza-napolitana",
+"pizza-margarita"
+],
+"new-haven-style-pizza": [
+"pizza",
+"pizza-margarita"
+],
+"new-york-style-pizza": [
+"pizza",
+"pizza-margarita"
+],
+"octopus": [
+"pulpo-cocido"
+],
+"olla-podrida": [
+"alubias-con-embutido",
+"carne-guisada"
+],
+"omelette": [
+"tortilla-francesa",
+"tortilla-queso",
+"tortilla-champinones"
+],
+"omurice": [
+"tortilla-francesa",
+"arroz-blanco-cocido"
+],
+"onigiri": [
+"arroz-blanco-cocido",
+"alga-nori"
+],
+"orange-chicken": [
+"pollo-empanado"
+],
+"ostkaka": [
+"tarta-queso"
+],
+"oxtail-stew": [
+"carne-guisada"
+],
+"oyakodon": [
+"arroz-blanco-cocido",
+"pollo-pechuga",
+"huevo"
+],
+"oyster-omelette": [
+"tortilla-francesa"
+],
+"oysters-bienville": [
+"ostras"
+],
+"oysters-en-brochette": [
+"ostras"
+],
+"oysters-rockefeller": [
+"ostras"
+],
+"pa-amb-tomaquet": [
+"pan-rustico",
+"tomate",
+"aceite-oliva-virgen-extra"
+],
+"pad-thai": [
+"fideos-arroz-cocidos"
+],
+"paella": [
+"paella",
+"paella-envasada"
+],
+"pain-au-chocolat": [
+"napolitana-chocolate"
+],
+"palak-paneer": [
+"espinacas-cocidas"
+],
+"palatschinke": [
+"crepe"
+],
+"pan-bagnat": [
+"bocadillo-atun"
+],
+"pan-dulce": [
+"bollo-leche"
+],
+"pancake": [
+"tortitas-americanas"
+],
+"panellets": [
+"mazapan"
+],
+"panettone": [
+"panettone"
+],
+"panna-cotta": [
+"natillas"
+],
+"parfait": [
+"yogur-griego",
+"muesli-crujiente"
+],
+"parmigiana": [
+"berenjena-asada",
+"mozzarella",
+"tomate-frito"
+],
+"pasta-salad": [
+"ensalada-pasta"
+],
+"pastitsio": [
+"macarrones-bolonesa"
+],
+"pastrami-on-rye": [
+"pan-centeno",
+"jamon-cocido"
+],
+"pastry-heart": [
+"palmera"
+],
+"pasulj": [
+"alubias-con-embutido"
+],
+"pate": [
+"pate"
+],
+"patty": [
+"picada-vacuno-15-cocinada"
+],
+"pea-soup": [
+"guisantes-secos-cocidos"
+],
+"peanut-butter": [
+"crema-cacahuete",
+"pan-molde"
+],
+"peanut-butter-and-jelly-sandwich": [
+"crema-cacahuete",
+"mermelada",
+"pan-molde"
+],
+"peanut-butter-cookie": [
+"cookies"
+],
+"peking-duck": [
+"pato-magret"
+],
+"pepperoni": [
+"pizza-carne",
+"salami"
+],
+"petit-gateau": [
+"tarta-chocolate"
+],
+"phanaeng-curry": [
+"pollo-curry"
+],
+"pho": [
+"fideos-arroz-cocidos",
+"caldo-cocido"
+],
+"piadina": [
+"tortilla-trigo"
+],
+"picadillo": [
+"picada-vacuno-15-cocinada"
+],
+"pickled-cucumber": [
+"pepinillos"
+],
+"pico-de-gallo": [
+"tomate",
+"cebolla-cruda"
+],
+"pilaf": [
+"arroz-blanco-cocido"
+],
+"pincho": [
+"pinchos-cerdo"
+],
+"piperade": [
+"pisto"
+],
+"pirozhki": [
+"hojaldre-carne"
+],
+"pissaladiere": [
+"pizza"
+],
+"pisto": [
+"pisto"
+],
+"pizza-bagel": [
+"bagel",
+"pizza-margarita"
+],
+"pljeskavica": [
+"picada-vacuno-15-cocinada"
+],
+"po-boy": [
+"bocadillo-jamon-cocido"
+],
+"poke": [
+"salmon",
+"arroz-blanco-cocido"
+],
+"polenta": [
+"polenta-cocida"
+],
+"popiah": [
+"rollito-primavera"
+],
+"poppyseed-muffin": [
+"muffin"
+],
+"pork-and-beans": [
+"alubias-tomate"
+],
+"pork-tenderloin-sandwich": [
+"cerdo-solomillo-cocinado",
+"pan-hamburguesa"
+],
+"porra-antequerana": [
+"salmorejo"
+],
+"pot-pie": [
+"hojaldre-carne"
+],
+"potato-salad": [
+"ensaladilla",
+"ensalada-patata"
+],
+"potato-skins": [
+"patata-asada"
+],
+"potato-wedges": [
+"patatas-gajo"
+],
+"potatoes-o-brien": [
+"patatas-salteadas"
+],
+"pound-cake": [
+"bizcocho"
+],
+"prawn-ball": [
+"gambas"
+],
+"profiterole": [
+"nata-montada",
+"chocolate-leche"
+],
+"prosciutto": [
+"jamon-curado",
+"jamon-serrano"
+],
+"prosciutto-di-norcia": [
+"jamon-curado"
+],
+"protein-bar": [
+"barrita-cereales"
+],
+"psarosoupa": [
+"sopa-pescado"
+],
+"pumpkin-pie": [
+"calabaza-asada"
+],
+"puri": [
+"pan-pita"
+],
+"quad-city-style-pizza": [
+"pizza",
+"pizza-margarita"
+],
+"quesadilla": [
+"tortilla-trigo",
+"queso-rallado-mezcla"
+],
+"quiche": [
+"quiche"
+],
+"raclette": [
+"patata-cocida",
+"queso-semicurado"
+],
+"raita": [
+"salsa-yogur"
+],
+"rajma": [
+"alubias-rojas-cocidas"
+],
+"ramen": [
+"fideos-orientales",
+"caldo-pollo"
+],
+"ratatouille": [
+"pisto"
+],
+"red-beans-and-rice": [
+"alubias-rojas-cocidas",
+"arroz-blanco-cocido"
+],
+"red-curry": [
+"pollo-curry"
+],
+"red-velvet-cake": [
+"tarta-chocolate"
+],
+"rendang": [
+"carne-guisada"
+],
+"reuben-sandwich": [
+"bocadillo-jamon-cocido"
+],
+"revithia": [
+"garbanzos-cocidos"
+],
+"ribollita": [
+"sopa-verduras"
+],
+"rice-krispies-treats": [
+"barrita-cereales"
+],
+"rice-pudding": [
+"arroz-con-leche"
+],
+"risalamande": [
+"arroz-con-leche"
+],
+"risotto": [
+"risotto"
+],
+"roast-beef": [
+"rosbif"
+],
+"roast-beef-sandwich": [
+"rosbif",
+"pan-blanco"
+],
+"rodgrod": [
+"frambuesas",
+"moras"
+],
+"rolled-oyster": [
+"ostras"
+],
+"ropa-vieja": [
+"carne-guisada"
+],
+"rosca-de-reyes": [
+"roscon"
+],
+"rosti": [
+"patatas-salteadas"
+],
+"rye-bread": [
+"pan-centeno"
+],
+"sachertorte": [
+"tarta-chocolate"
+],
+"salade-nicoise": [
+"lechuga",
+"atun-aceite",
+"huevo-cocido"
+],
+"salami": [
+"salami",
+"salchichon"
+],
+"salisbury-steak": [
+"picada-vacuno-15-cocinada"
+],
+"salmorejo": [
+"salmorejo"
+],
+"saltimbocca": [
+"ternera-filete-plancha",
+"jamon-curado"
+],
+"sambar": [
+"lentejas-cocidas"
+],
+"samosa": [
+"hojaldre-carne"
+],
+"sandwich": [
+"sandwich-mixto",
+"bocadillo-jamon-cocido"
+],
+"sarma": [
+"col-cocida",
+"picada-vacuno-15-cocinada"
+],
+"sataras": [
+"pisto"
+],
+"satay": [
+"pinchos-cerdo"
+],
+"sausage": [
+"salchicha-fresca-cocinada"
+],
+"sausage-sandwich": [
+"salchicha-fresca-cocinada",
+"pan-blanco"
+],
+"sausage-stroganoff": [
+"salchicha-fresca-cocinada"
+],
+"scampi": [
+"cigalas",
+"gambas"
+],
+"schiacciata": [
+"pan-blanco"
+],
+"schnitzel": [
+"ternera-filete-plancha",
+"pan-rallado"
+],
+"schweinshaxe": [
+"cerdo-paleta"
+],
+"scotch-pie": [
+"hojaldre-carne"
+],
+"seattle-style-hot-dog": [
+"perrito-caliente"
+],
+"senate-bean-soup": [
+"alubias-blancas-cocidas"
+],
+"sesame-chicken": [
+"pollo-empanado"
+],
+"shakshouka": [
+"huevo-poche",
+"tomate-triturado"
+],
+"shanghai-fried-noodles": [
+"fideos-salteados"
+],
+"shashlik": [
+"pinchos-cerdo"
+],
+"shave-ice": [
+"polo-hielo"
+],
+"shaved-ice": [
+"polo-hielo"
+],
+"shawarma": [
+"kebab"
+],
+"she-crab-soup": [
+"buey-mar"
+],
+"shish-taouk": [
+"pollo-pechuga-plancha"
+],
+"shrimp-and-grits": [
+"gambas",
+"polenta-cocida"
+],
+"shrimp-creole": [
+"gambas"
+],
+"shrimp-dejonghe": [
+"gambas"
+],
+"shrimp-louie": [
+"gambas",
+"lechuga"
+],
+"shrimp-roe-noodles": [
+"fideos-orientales"
+],
+"siu-yuk": [
+"cerdo-panceta"
+],
+"sloppy-joe": [
+"picada-vacuno-15-cocinada",
+"pan-hamburguesa"
+],
+"smorrebrod": [
+"pan-centeno"
+],
+"smyrna-meatballs": [
+"albondigas-tomate"
+],
+"sonoran-hot-dog": [
+"perrito-caliente"
+],
+"sopaipilla": [
+"churros"
+],
+"sorbetes": [
+"sorbete"
+],
+"souvlaki": [
+"pinchos-cerdo"
+],
+"soy-egg": [
+"huevo-cocido"
+],
+"soybean-sprout": [
+"brotes-soja"
+],
+"spaghetti": [
+"pasta-cocida",
+"tomate-frito"
+],
+"spaghetti-aglio-e-olio": [
+"pasta-cocida",
+"aceite-oliva-virgen-extra"
+],
+"spaghetti-alle-vongole": [
+"pasta-cocida",
+"almejas-cocidas"
+],
+"spanakopita": [
+"espinacas-cocidas",
+"feta"
+],
+"spanish-rice": [
+"arroz-blanco-cocido",
+"tomate-frito"
+],
+"squab": [
+"codorniz"
+],
+"squid": [
+"calamar-plancha",
+"calamares-romana"
+],
+"squid-lu-au": [
+"calamar-plancha"
+],
+"squid-tongseng": [
+"calamar-plancha"
+],
+"st-louis-style-pizza": [
+"pizza",
+"pizza-margarita"
+],
+"steak-de-burgo": [
+"ternera-filete-plancha"
+],
+"steak-diane": [
+"ternera-filete-plancha"
+],
+"steak-sandwich": [
+"ternera-filete-plancha",
+"pan-blanco"
+],
+"steak-tartare": [
+"picada-vacuno-5"
+],
+"steamed-clams": [
+"almejas-cocidas"
+],
+"steamed-meatball": [
+"albondigas"
+],
+"stinky-tofu": [
+"tofu"
+],
+"stir-fried-tomato-and-scrambled-eggs": [
+"huevo-revuelto",
+"tomate"
+],
+"stracciatella": [
+"caldo-pollo",
+"huevo"
+],
+"stromboli": [
+"pizza-jamon-queso"
+],
+"stuffed-peppers": [
+"pimiento-rojo",
+"picada-vacuno-15-cocinada"
+],
+"submarine-sandwich": [
+"bocadillo-jamon-cocido"
+],
+"suckling-pig": [
+"cerdo-paleta"
+],
+"sundae": [
+"helado"
+],
+"sundae-2": [
+"helado"
+],
+"sushi": [
+"sushi"
+],
+"sweet-and-sour-pork": [
+"cerdo-lomo",
+"salsa-agridulce"
+],
+"sweet-potato-soup": [
+"crema-calabaza",
+"boniato-cocido"
+],
+"swiss-roll": [
+"bizcocho"
+],
+"swiss-steak": [
+"carne-guisada"
+],
+"syrniki": [
+"tortitas-americanas",
+"requeson"
+],
+"tabbouleh": [
+"tabule"
+],
+"taco": [
+"tortilla-maiz",
+"picada-vacuno-15-cocinada"
+],
+"tahini": [
+"tahini"
+],
+"tajine": [
+"carne-guisada"
+],
+"tandoori-chicken": [
+"pollo-asado"
+],
+"tantuni": [
+"kebab"
+],
+"tarator": [
+"yogur-natural",
+"pepino"
+],
+"tarta-de-santiago": [
+"bizcocho",
+"almendras"
+],
+"tarte-tatin": [
+"tarta-manzana"
+],
+"tartiflette": [
+"patatas-gratinadas"
+],
+"tea-egg": [
+"huevo-cocido"
+],
+"tekkadon": [
+"atun-rojo",
+"arroz-blanco-cocido"
+],
+"tempura": [
+"gambas",
+"verduras-wok"
+],
+"teurgoule": [
+"arroz-con-leche"
+],
+"thai-fried-rice": [
+"arroz-tres-delicias"
+],
+"tiropita": [
+"feta"
+],
+"tofu-skin-roll": [
+"tofu"
+],
+"tonkatsu": [
+"cerdo-lomo",
+"pan-rallado"
+],
+"totopo": [
+"nachos"
+],
+"tres-leches-cake": [
+"bizcocho",
+"leche-condensada"
+],
+"tripe": [
+"callos"
+],
+"tripe-soup": [
+"callos"
+],
+"tulumba": [
+"churros"
+],
+"tuna-casserole": [
+"atun-natural",
+"pasta-cocida"
+],
+"tuna-fish-sandwich": [
+"bocadillo-atun"
+],
+"tuna-pot": [
+"atun-natural"
+],
+"turducken": [
+"pavo-asado"
+],
+"turron": [
+"turron"
+],
+"udon": [
+"fideos-orientales"
+],
+"ukha": [
+"sopa-pescado"
+],
+"unagi": [
+"pescado-blanco-cocinado",
+"arroz-blanco-cocido"
+],
+"veal": [
+"ternera-lechal-filete"
+],
+"veggie-burger": [
+"hamburguesa-verduras",
+"hamburguesa-soja"
+],
+"vichyssoise": [
+"puerro-cocido",
+"patata-cocida"
+],
+"vitello-tonnato": [
+"ternera-lechal-cocinada",
+"atun-aceite"
+],
+"waffle": [
+"gofre"
+],
+"white-boiled-shrimp": [
+"gambas-cocidas",
+"langostinos-cocidos"
+],
+"white-cut-chicken": [
+"pollo-asado"
+],
+"white-rice": [
+"arroz-blanco-cocido",
+"arroz-basmati-cocido"
+],
+"wonton-noodles": [
+"fideos-orientales"
+],
+"wrap": [
+"wrap-pollo"
+],
+"yakisoba": [
+"fideos-salteados"
+],
+"yakitori": [
+"pinchos-cerdo",
+"pollo-pechuga-plancha"
+],
+"yangzhou-fried-rice": [
+"arroz-tres-delicias"
+],
+"youtiao": [
+"churros"
+],
+"zaalouk": [
+"berenjena-asada",
+"tomate"
+],
+"zarangollo": [
+"calabacin-cocido",
+"huevo-revuelto",
+"cebolla-cocida"
+]
+}
+}

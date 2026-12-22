@@ -1,0 +1,608 @@
+{
+ "v": "2026-12-17",
+ "nota": "Platos españoles para nut-ia.js. «parecidos»: clases del modelo AIY que, si salen, hacen que se proponga también este plato (regla del equipo, sin medir con fotos españolas). «ejemplos»: fotos de ejemplo vectorizadas (1024 valores int8 en base64, sin la foto). Raciones: ver «fuente» de cada una.",
+ "umbrales": {
+  "propioPrimero": 0.84,
+  "propioPropuesta": 0.76,
+  "parecido": 0.12
+ },
+ "platos": [
+  {
+   "clase": "es-tortilla-de-patatas",
+   "es": "Tortilla de patatas",
+   "alimentos": [
+    "tortilla-patatas"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 150,
+    "min": 100,
+    "max": 250,
+    "fuente": "Estimación habitual del equipo (no es dato oficial): plato casero típico en España",
+    "nota": "1 porción (1/6 de una tortilla de 5–6 huevos); un pincho ≈ 100 g"
+   },
+   "composicion": "Patata, huevo, aceite de oliva y, a menudo, cebolla. Varía mucho el aceite según la receta.",
+   "parecidos": [
+    "omelette",
+    "quiche",
+    "khai-yat-sai",
+    "oyster-omelette",
+    "potato-skins"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-lentejas",
+   "es": "Lentejas guisadas",
+   "alimentos": [
+    "lentejas-con-embutido",
+    "lentejas-cocidas",
+    "sopa-lentejas"
+   ],
+   "tipo": "hondo",
+   "racion": {
+    "g": 300,
+    "min": 250,
+    "max": 400,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (60–80 g de legumbre en crudo por plato) + Estimación habitual del equipo (no es dato oficial): plato casero típico en España",
+    "nota": "plato hondo con su caldo y verduras"
+   },
+   "composicion": "Lentejas, caldo, verduras (zanahoria, cebolla, pimiento) y a veces chorizo o morcilla.",
+   "parecidos": [
+    "dal-makhani",
+    "sambar",
+    "gheimeh",
+    "ezogelin-soup",
+    "harira",
+    "chili-con-carne",
+    "khichdi",
+    "misal",
+    "usal",
+    "rajma",
+    "lobio",
+    "pasulj",
+    "feijoada"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-garbanzos",
+   "es": "Garbanzos guisados o cocido",
+   "alimentos": [
+    "garbanzos-cocidos",
+    "caldo-cocido",
+    "carne-guisada"
+   ],
+   "tipo": "hondo",
+   "racion": {
+    "g": 300,
+    "min": 250,
+    "max": 450,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (60–80 g de legumbre en crudo por plato) + Estimación habitual del equipo (no es dato oficial): plato casero típico en España",
+    "nota": "plato hondo; el cocido completo con carnes puede pasar de 450 g"
+   },
+   "composicion": "Garbanzos con verduras; en el cocido, además, carnes, tocino, chorizo y morcilla.",
+   "parecidos": [
+    "chana-masala",
+    "chole-bhature",
+    "revithia",
+    "lablabi",
+    "minestra-di-ceci",
+    "cocido-madrileno",
+    "cocido-montanes",
+    "cocido-lebaniego",
+    "escudella-i-carn-d-olla",
+    "olla-podrida"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-pollo-a-la-plancha",
+   "es": "Pollo a la plancha",
+   "alimentos": [
+    "pollo-pechuga-plancha",
+    "pollo-asado"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 125,
+    "min": 100,
+    "max": 200,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (carnes magras y aves: 100–125 g)",
+    "nota": "1 filete de pechuga"
+   },
+   "composicion": "Pechuga o muslo de pollo con un poco de aceite.",
+   "parecidos": [
+    "ayam-bakar",
+    "kai-yang",
+    "tandoori-chicken",
+    "white-cut-chicken",
+    "chicken-francaise",
+    "shish-taouk",
+    "jujeh-kabab",
+    "yakitori",
+    "soy-sauce-chicken",
+    "chicken-vesuvio"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-filete-a-la-plancha",
+   "es": "Filete a la plancha (ternera o cerdo)",
+   "alimentos": [
+    "ternera-filete-plancha",
+    "cerdo-chuleta-plancha",
+    "entrecot-plancha"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 125,
+    "min": 100,
+    "max": 250,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (carnes: 100–125 g)",
+    "nota": "1 filete; un entrecot suele pasar de 200 g"
+   },
+   "composicion": "Filete de ternera o lomo de cerdo con un poco de aceite.",
+   "parecidos": [
+    "bistek",
+    "churrasco",
+    "carne-asada",
+    "london-broil",
+    "delmonico-steak",
+    "steak-diane",
+    "steak-de-burgo",
+    "rostbratel",
+    "vanillerostbraten",
+    "bife-a-cavalo",
+    "grillades"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-huevo-frito",
+   "es": "Huevo frito",
+   "alimentos": [
+    "huevo-plancha"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 65,
+    "min": 55,
+    "max": 130,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (huevo mediano 53–63 g) + aceite absorbido (estimación)",
+    "nota": "por huevo; 1–2 huevos por ración",
+    "porUnidad": 65
+   },
+   "composicion": "Huevo frito en aceite de oliva (absorbe algo de aceite).",
+   "parecidos": [
+    "yam-khai-dao",
+    "huevos-rancheros",
+    "bife-a-cavalo",
+    "loco-moco",
+    "arroz-a-la-cubana",
+    "huevos-divorciados",
+    "eggs-benedict"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-ensalada-mixta",
+   "es": "Ensalada mixta",
+   "alimentos": [
+    "lechuga",
+    "tomate",
+    "atun-natural"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 200,
+    "min": 150,
+    "max": 300,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (verduras y hortalizas: 150–200 g, «1 plato de ensalada variada»)",
+    "nota": "sin contar el aliño"
+   },
+   "composicion": "Lechuga, tomate, cebolla y a menudo atún, huevo, maíz o aceitunas; aliño de aceite aparte.",
+   "parecidos": [
+    "garden-salad",
+    "greek-salad",
+    "caprese-salad",
+    "cobb-salad",
+    "salade-nicoise",
+    "fattoush",
+    "kachumbari",
+    "sabich-salad"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-pescado-a-la-plancha",
+   "es": "Pescado a la plancha",
+   "alimentos": [
+    "pescado-blanco-cocinado",
+    "merluza-cocinada",
+    "salmon-plancha"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 140,
+    "min": 125,
+    "max": 200,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (pescados: 125–150 g, «1 filete individual»)",
+    "nota": "1 filete"
+   },
+   "composicion": "Filete de pescado (merluza, dorada, salmón…) con un poco de aceite.",
+   "parecidos": [
+    "fish-slice",
+    "masgouf",
+    "huachinango-a-la-veracruzana",
+    "grillades"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-pan",
+   "es": "Pan",
+   "alimentos": [
+    "pan-blanco",
+    "pan-rustico",
+    "pan-integral"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 50,
+    "min": 40,
+    "max": 60,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (pan: 40–60 g, «3–4 rebanadas o un panecillo»)",
+    "nota": "por ración",
+    "porUnidad": 50
+   },
+   "composicion": "Pan de trigo (blanco, de pueblo o integral).",
+   "parecidos": [
+    "rye-bread",
+    "cottage-loaf",
+    "pane-di-altamura",
+    "fougasse",
+    "bolillo",
+    "pistolette",
+    "khubz",
+    "zopf",
+    "pa-amb-tomaquet",
+    "cornbread"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-patatas-fritas",
+   "es": "Patatas fritas",
+   "alimentos": [
+    "patatas-fritas"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 130,
+    "min": 90,
+    "max": 200,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (patatas: 150–200 g en crudo) + Estimación habitual del equipo (no es dato oficial): plato casero típico en España",
+    "nota": "guarnición o ración"
+   },
+   "composicion": "Patata frita en aceite.",
+   "parecidos": [
+    "home-fries",
+    "cheese-fries",
+    "potato-wedges",
+    "potatoes-o-brien",
+    "carne-asada-fries"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-patatas-al-horno",
+   "es": "Patatas al horno",
+   "alimentos": [
+    "patata-asada",
+    "patatas-gajo"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 175,
+    "min": 150,
+    "max": 250,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (patatas: 150–200 g, «1 patata grande o dos pequeñas»)",
+    "nota": "ración"
+   },
+   "composicion": "Patata asada, a veces con aceite y especias.",
+   "parecidos": [
+    "baked-potato",
+    "potato-wedges",
+    "potato-skins",
+    "salt-potatoes"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-croquetas",
+   "es": "Croquetas",
+   "alimentos": [
+    "croquetas-patata"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 150,
+    "min": 100,
+    "max": 210,
+    "fuente": "Estimación habitual del equipo (no es dato oficial): plato casero típico en España",
+    "nota": "unas 5 croquetas caseras de ~30 g",
+    "porUnidad": 30
+   },
+   "composicion": "Bechamel con jamón, pollo, bacalao o cocido; rebozadas y fritas.",
+   "parecidos": [
+    "croquette",
+    "korokke",
+    "arancini"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-arroz",
+   "es": "Arroz (paella, arroz blanco…)",
+   "alimentos": [
+    "paella",
+    "arroz-blanco-cocido"
+   ],
+   "tipo": "plano",
+   "racion": {
+    "g": 250,
+    "min": 180,
+    "max": 350,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (arroz: 60–80 g en crudo por plato) + Estimación habitual del equipo (no es dato oficial): plato casero típico en España",
+    "nota": "plato; la paella suele servirse algo más"
+   },
+   "composicion": "Arroz cocido; en la paella, además, pollo, marisco o verduras y aceite.",
+   "parecidos": [
+    "paella",
+    "white-rice",
+    "arros-negre",
+    "fideua",
+    "arroz-con-pollo",
+    "arroz-a-la-cubana",
+    "pilaf",
+    "spanish-rice"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-salmorejo-gazpacho",
+   "es": "Salmorejo o gazpacho",
+   "alimentos": [
+    "salmorejo",
+    "gazpacho"
+   ],
+   "tipo": "hondo",
+   "racion": {
+    "g": 250,
+    "min": 200,
+    "max": 330,
+    "fuente": "Estimación habitual del equipo (no es dato oficial): plato casero típico en España",
+    "nota": "un cuenco o un vaso grande"
+   },
+   "composicion": "Tomate, pan (salmorejo), aceite de oliva, ajo; el gazpacho lleva además pepino y pimiento.",
+   "parecidos": [
+    "salmorejo",
+    "gazpacho",
+    "porra-antequerana"
+   ],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-manzana",
+   "es": "Manzana",
+   "alimentos": [
+    "manzana"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 180,
+    "min": 108,
+    "max": 270,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 180
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-platano",
+   "es": "Plátano",
+   "alimentos": [
+    "platano"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 120,
+    "min": 72,
+    "max": 180,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 120
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-naranja",
+   "es": "Naranja",
+   "alimentos": [
+    "naranja"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 200,
+    "min": 120,
+    "max": 300,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 200
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-mandarina",
+   "es": "Mandarina",
+   "alimentos": [
+    "mandarina"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 80,
+    "min": 48,
+    "max": 120,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 80
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-pera",
+   "es": "Pera",
+   "alimentos": [
+    "pera"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 170,
+    "min": 102,
+    "max": 255,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 170
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-kiwi",
+   "es": "Kiwi",
+   "alimentos": [
+    "kiwi"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 90,
+    "min": 54,
+    "max": 135,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 90
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-uvas",
+   "es": "Uvas",
+   "alimentos": [
+    "uvas",
+    "uva-blanca",
+    "uva-negra"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 150,
+    "min": 90,
+    "max": 225,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 150
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-fresas",
+   "es": "Fresas",
+   "alimentos": [
+    "fresas"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 150,
+    "min": 90,
+    "max": 225,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 150
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-melocoton",
+   "es": "Melocotón",
+   "alimentos": [
+    "melocoton"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 150,
+    "min": 90,
+    "max": 225,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 150
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-melon",
+   "es": "Melón",
+   "alimentos": [
+    "melon-blanco"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 200,
+    "min": 120,
+    "max": 300,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 200
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  },
+  {
+   "clase": "es-fruta-sandia",
+   "es": "Sandía",
+   "alimentos": [
+    "sandia"
+   ],
+   "tipo": "unidad",
+   "racion": {
+    "g": 250,
+    "min": 150,
+    "max": 375,
+    "fuente": "SENC 2016, «Raciones recomendadas» (tabla «Peso de cada ración», www.ucm.es/data/cont/docs/429-2016-03-06-Raciones-recomendadas-SENC-2016.pdf) (frutas: 120–200 g, «1 pieza mediana», «2 rodajas de melón»)",
+    "nota": "1 pieza o ración (parte comestible)",
+    "porUnidad": 250
+   },
+   "composicion": "Fruta entera.",
+   "parecidos": [],
+   "ejemplos": []
+  }
+ ]
+}

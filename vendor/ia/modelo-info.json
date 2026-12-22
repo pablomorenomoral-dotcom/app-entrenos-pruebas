@@ -1,0 +1,22 @@
+{
+ "origen_sha256": "03dd6d9129501f97be00775d9e17b5d9ad13be730149352adb8f4ca953b7a650",
+ "parcheado_sha256": "2986e72da0f2d9956a8ba165f7d923ba57bf5328c718e12da5d203e98cee83e2",
+ "cambio": "subgraph[0].outputs[0]: 90 (Softmax uint8 2024) \u2192 86 (AvgPool float32 1024); 4 bytes en la posici\u00f3n 21087132",
+ "pesos": {
+  "offset": 188400,
+  "filas": 2024,
+  "cols": 1024,
+  "tipo": "float32le"
+ },
+ "sesgos": {
+  "offset": 1576,
+  "n": 2024,
+  "tipo": "float32le"
+ },
+ "entrada": [
+  1,
+  192,
+  192,
+  3
+ ]
+}
