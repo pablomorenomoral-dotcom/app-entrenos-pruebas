@@ -1101,3 +1101,61 @@ body:has(.nHoja.avisos,.nHoja.llevar,.nHoja.ajustes,.nHoja.ingest) .nutUndo{visi
 .nfC .nStep output{min-width:42px}
 @media (max-width:360px){.nfU{order:4;flex:0 0 100%;margin-top:-6px}.nHoja.foto .nHCab h2{font-size:20px}.nfA{gap:9px}.neT label{padding-left:10px;gap:6px}.neT label.neS{padding-left:18px}.neT .nfG{padding:0 7px}.neT .nfG input{width:46px}}
 @media (forced-colors:active){.nfMar i,.nfN{forced-color-adjust:none}.nfOp[aria-pressed=true]{outline:2px solid Highlight}}
+
+/* ---- Más nutrientes, vitaminas y minerales (a96) ---- */
+.nuM{margin:0 0 10px;border:1px solid #454a47;border-radius:14px;background:#252725}
+.nuM>summary{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 14px;cursor:pointer;list-style:none}
+.nuM>summary::-webkit-details-marker{display:none}
+.nuM>summary svg{width:22px;height:22px;fill:none;stroke:#7fd9f7;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nuM>summary span{flex:1;min-width:0}.nuM>summary b{display:block;font:600 16px/1.25 Roboto,sans-serif}.nuM>summary small{display:block;margin-top:2px;font-size:13.5px;line-height:1.35;color:#bfc4c0}
+.nuM>summary>svg:last-child{width:18px;height:18px;stroke:#9aa09c;stroke-width:2.2;transform:rotate(90deg);transition:transform .15s}.nuM[open]>summary>svg:last-child{transform:rotate(270deg)}
+.nuC{padding:0 14px 12px}.nuC h4{margin:14px 0 2px;font:600 15px Roboto,sans-serif}.nuC .fine{margin:8px 0 0}
+.nuL{list-style:none;margin:0;padding:0}
+.nuL>li{border-top:1px solid #3b3f3c}.nuL>li:first-child{border-top:0}
+.nuC .nuL>li,.nuD button{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(30px,.8fr) 82px 52px;align-items:center;gap:10px;min-height:42px;font-size:15px;line-height:1.25}
+.nuC .nuL>li{grid-template-columns:120px minmax(16px,1fr) 74px 50px;gap:8px}
+.nuL b{font-weight:600;white-space:nowrap;text-align:right;font-size:14.5px}.nuL small{color:#bfc4c0;font-size:13.5px;text-align:right;white-space:nowrap}
+.nuB{display:block;height:6px;border-radius:3px;background:#444a47;overflow:hidden}.nuB i{display:block;height:100%;border-radius:3px;background:var(--blue)}.nuB.lleno i{background:var(--nAcero)}.nuB.nuT i{background:#9aa39e}.nuB.nuT.mas i{background:var(--nP)}
+.nuD button{width:100%;min-height:50px;padding:0;border:0;background:none;color:var(--ink);text-align:left;font:inherit;font-size:15px;cursor:pointer}
+.nuDe{padding:0 0 12px;font-size:14.5px;line-height:1.45;color:#d3d7d4}.nuDe p{margin:4px 0}.nuDe ul{list-style:none;margin:0;padding:0}.nuDe li{display:flex;justify-content:space-between;gap:12px;padding:3px 0}.nuDe li b{font-size:14px}
+.nuCo{margin:10px 0 4px;font-size:15px;line-height:1.45;color:#d3d7d4}.nuNo{margin:0 0 2px}
+.nuF{margin:10px 0 0}
+@media(max-width:340px){.nuC .nuL>li{grid-template-columns:minmax(0,1fr) 74px 50px;gap:6px}.nuC .nuL>li>i{display:none}.nuD button{grid-template-columns:minmax(0,1.3fr) minmax(20px,.45fr) 72px 48px;gap:6px;font-size:14px}}
+/* ---- Platos por ingredientes ---- */
+.npL{list-style:none;margin:10px 0 0;padding:0}.npL li{display:flex;align-items:center;gap:10px;min-height:58px;border-top:1px solid #444744}.npL li:first-child{border-top:0}
+.npN{flex:1;min-width:0}.npN b{display:block;font:600 15.5px/1.3 Roboto,sans-serif;overflow-wrap:anywhere}.npN small{color:#bfc4c0;font-size:13.5px}
+.npL .nfG{order:0;margin-left:0}.npL .nfX{position:static;order:1;margin:0 -8px 0 -6px}.npM{margin:10px 0 12px}
+.nPrevia[hidden]{display:none}
+.nGru{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}.nGru .nChipB{margin:0}
+.nGruV{display:flex;align-items:center;gap:8px;margin:4px 0}.nGruV h3{margin:0;font:600 17px Roboto,sans-serif}
+.nuD em{grid-column:span 2;font-style:normal;color:#9aa09c;text-align:right;font-size:14px}
+
+/* ===== Auditoría de diseño a96 (23/12/2026): al final de nutr.css ===== */
+/* Grupos: dos columnas ordenadas en vez de una nube de 21 botones */
+.nGru{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}
+.nGru button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:54px;padding:8px 12px;border:1px solid #454a47;border-radius:14px;background:linear-gradient(180deg,#2f3230,#252725);color:var(--ink);text-align:left;cursor:pointer}
+.nGru b{min-width:0;font:600 15px/1.25 Roboto,sans-serif}.nGru small{flex:none;font-size:13.5px;color:#bfc4c0}
+.nGru .nGPl{grid-column:1/-1;gap:12px;min-height:66px;padding:10px 14px;border-color:#2f7d9b;background:radial-gradient(130% 130% at 0 0,#14506c 0,#1c3440 46%,#232625 100%)}
+.nGPl span{flex:1;min-width:0}.nGPl b{display:block;font:21px/1.15 var(--brand);color:#fff}.nGPl small{display:block;margin-top:2px;line-height:1.35;color:#cfe3ec}
+.nGPl svg,.nRowB[data-pl] svg{flex:none;width:24px;height:24px;fill:none;stroke:#7fd9f7;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.nGPl svg:last-child,.nRowB[data-pl] svg{width:18px;height:18px;stroke:#bfc4c0;stroke-width:2.2}
+/* El título del grupo y «Volver» siguen a la vista al bajar por la lista */
+.nGruV{position:sticky;top:-16px;z-index:2;margin:0 -16px;padding:10px 16px;background:#333533;border-bottom:1px solid #444744}.nGruV h3{font:21px/1.2 var(--brand)}.nGruV+.nLista>li:first-child{border-top:0}
+/* Un plato se abre: flecha donde los alimentos llevan el + */
+.nRowB[data-pl]{display:grid;grid-template-columns:minmax(0,1fr) 46px;align-items:center}.nRowB[data-pl] svg{grid-area:1/2/3/3;justify-self:center}
+/* Vitaminas: nombre y cifras en una línea y la barra debajo, a todo lo ancho. Cabe con letra grande y no parte palabras */
+.nuK{margin:4px 0 8px;font-size:14px;line-height:1.45;color:#bfc4c0}
+.nuC .nuL>li,.nuD button{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;min-height:48px;padding:9px 0 10px;font-size:15.5px;line-height:1.3}
+.nuL>li>span,.nuD button>span{flex:1 1 auto;overflow-wrap:normal}
+.nuL b{flex:none;font-size:14.5px;font-weight:500;color:#cfd3d0}.nuL b,.nuC .nuL small,.nuD small{margin-left:auto}.nuC .nuL small,.nuD small{flex:none;min-width:3.7em;font-size:15px;font-weight:700;color:#fff}
+.nuC .nuL>li>i,.nuD button>i{display:block!important;order:9;flex:0 0 100%;margin-top:7px}.nuC .nuL>li>i:not(.nuB){margin:0}
+.nuB.lleno i{background:var(--blue)}.nuB.nuT i{background:#aab2ad}.nuD em{flex:none;margin-left:auto;color:#b4b9b5}
+.nuC .nuL>li{gap:0 10px}.nuDe{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:#222422}.nuDe p{margin:0 0 4px}.nuDe ul+p{margin:8px 0 0}.nuDe li{border:0}.nuDe li b{color:#fff;font-weight:600}
+.nutr .nLT{margin:22px 0 2px;font:21px/1.2 var(--brand);letter-spacing:0;color:#fff}.nuCo{margin:4px 0 0}
+.nuD button:focus-visible{outline:2px solid #00c2ff;outline-offset:2px;border-radius:8px}
+/* Plato */
+.npQ{margin:10px 0 6px;font-weight:600}.nSeg.npS{display:flex;flex-wrap:wrap}.npS button{flex:1 1 auto;padding:0 10px;white-space:nowrap}
+.npL li{padding:6px 0}.npN b{overflow-wrap:break-word}.npM .nfBus{scroll-margin:8px}
+.npH:has(#npB:not([hidden]))::after{content:"";display:block;height:46vh}
+.nPrevia:empty{display:none}
+@media(max-width:340px){.nGru button:not(.nGPl){flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;padding:8px 10px}.nGru b{font-size:14.5px}.nGPl b{font-size:20px}}
+@media(min-width:700px){.nGru{grid-template-columns:repeat(3,1fr)}}
