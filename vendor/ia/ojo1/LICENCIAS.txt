@@ -13,8 +13,29 @@ Todo funciona en el móvil del cliente. Nada de esta carpeta se conecta a ningú
    github.com/google-research-datasets/Nutrition5k) para estimar la cantidad. No se incluye ninguna foto de ese conjunto.
 4) ort.wasm.min.mjs y ort-wasm-simd-threaded.*: ONNX Runtime Web 1.31.1 (Microsoft), licencia MIT.
 
-5) Algunos vectores de frutas y verduras de conceptos.bin están calculados con las fotos de «Grocery Store Dataset»
-   (Marcus Klasson, Cheng Zhang, Hedvig Kjellström; licencia MIT). No se incluye ninguna foto.
+5) conceptos.bin (versión 3, 23/12/2026) está afinado con fotos de comida publicadas con licencia libre. Qué se ha hecho: se calculó el vector de cada foto
+   con el modelo del punto 1 y, con esos vectores, una corrección numérica para cada alimento. El archivo no contiene ninguna
+   foto: solo números. No se ha usado ninguna foto de clientes.
+   conceptos.bin y la lista «escala» de conceptos.json se ofrecen con licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional
+   (CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/deed.es), porque la corrección parte, entre otras, de fotos con esa licencia.
+   Eso vale solo para la adaptación (esos números). Lo que procede de SigLIP 2 sigue con licencia Apache-2.0. Los nombres, las fichas y
+   el resto de la app quedan fuera. Las fotos se ofrecieron sin garantías de sus autores. Autor de la adaptación: El hierro no miente (Pablo Moreno Moral).
+   Fotos utilizadas (sus autores no participan en la app ni la respaldan):
+   - SNAPMe DB v1.0. Chin, Larke, Bouzid, Nguyen, Vainberg, Smilowitz y Lemay. Ag Data Commons (USDA). doi.org/10.15482/USDA.ADC/1528346.
+     CC BY-SA 4.0. Copia usada: github.com/RichardStoker-USDA/snapme_food_vision_eval. 1.211 fotos.
+   - VLM Food Benchmark (GT_Mensa_2025). Marchetti, Capezzone, Esposito, De Spirito y Maulucci. doi.org/10.3390/nu18213582.
+     github.com/Metabolic-Intelligence-Lab/vlm-food-benchmark. CC BY 4.0. 34 fotos.
+   - Grocery Store Dataset. Marcus Klasson, Cheng Zhang y Hedvig Kjellström. MIT (texto más abajo).
+   - Recetarios publicados en GitHub:
+     CC0 o dominio público (Unlicense): skoenig/kochbuch, duelafn/Cookbook, Tiliavir/rezepte, HansDeLeenheer/Recipes, gutschke/recipes,
+       OMahoneyM/real-gourmet-ish, pscamodio/penna-cookbook, Rushmore75/foss.cooking, leplatrem/recettes, Binary-Kitchen/Rezepte,
+       Klimaschutz-Einfach-Machen/RezeptDatenbank, LukeSmithxyz/based.cooking, ronaldl29/public-domain-recipes.
+     MIT (el mismo texto que el de Grocery Store Dataset, más abajo): renehorstmann/Rezepte (© 2020-2024 René Horstmann), Naereen/cuisine
+       (© 2017 Lilian Besson), Nukesor/rezepte (© 2020 Arne Beer),
+       mrdbourke/food-not-food y mrdbourke/nutrify (© 2021 Daniel Bourke).
+     CC BY 4.0 (creativecommons.org/licenses/by/4.0/deed.es): RuinDig / Yuki Uchida, github.com/RuinDig/Galaxy-A53-5G_Food-Photos y
+       github.com/RuinDig/Youshoku-Kobayashi_Tokyo-Sugamo.
+     BSD de 2 cláusulas (BSD-2-Clause): AmarOk1412/Cha-Cuit (© 2022-2023 Sébastien Blin; texto al final).
 6) donde.bin y lee.bin (lectura de envases): PP-OCRv3 (detección) y PP-OCRv4 (reconocimiento, modelo inglés: no lee tildes ni eñes) de PaddlePaddle/PaddleOCR (Baidu),
    licencia Apache-2.0, en formato ONNX, del paquete npm paddle-ocr-onnx-models 0.2.0 (Apache-2.0). Sin cambios.
 7) Aviso (NOTICE) que acompaña a la copia de SigLIP 2 de la que se partió (de la copia original no se usa el codificador de texto en el móvil):
@@ -237,3 +258,27 @@ SOFTWARE.
       of your accepting any such warranty or additional liability.
 
    END OF TERMS AND CONDITIONS
+
+---------- Cha-Cuit ----------
+Copyright (c) 2022-2023, Sébastien Blin <sebastien.blin@enconn.fr>
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+this list of conditions and the following disclaimer in the documentation
+and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
+OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
