@@ -1,3 +1,66 @@
+Reconocimiento de la comida en la foto y lectura de etiquetas · licencias de lo que usa
+======================================================================================
+Todo funciona en el móvil del cliente. Nada de esta carpeta se conecta a ningún servidor.
+
+1) ojo.*.bin: SigLIP 2 base, parches de 16, 224 px (Google), licencia Apache-2.0.
+   Origen: codificador de imagen exportado a ONNX en github.com/cedricziel/stube y github.com/Fasust/img-labeling-models
+   (las dos copias dan el mismo resultado). CAMBIOS hechos para esta app (23/12/2026): la cabeza de atención se ha vuelto a escribir
+   para dar un vector por cada zona de la foto en una sola pasada, y los pesos se han pasado a 4 bits. Está partido en trozos.
+2) conceptos.json y conceptos.bin: nombres de alimentos elegidos por El hierro no miente y sus vectores, calculados con el
+   codificador de texto de SigLIP 2 (Google, Apache-2.0).
+3) plato.bin: AIY Vision Classifier Food V1 (Google), licencia Apache-2.0. CAMBIOS: recortado hasta su vector interno, pasado a ONNX
+   con pesos de 16 bits y con una capa final ajustada con datos de Nutrition5k (Google Research, CC BY 4.0: creativecommons.org/licenses/by/4.0;
+   github.com/google-research-datasets/Nutrition5k) para estimar la cantidad. No se incluye ninguna foto de ese conjunto.
+4) ort.wasm.min.mjs y ort-wasm-simd-threaded.*: ONNX Runtime Web 1.31.1 (Microsoft), licencia MIT.
+
+5) Algunos vectores de frutas y verduras de conceptos.bin están calculados con las fotos de «Grocery Store Dataset»
+   (Marcus Klasson, Cheng Zhang, Hedvig Kjellström; licencia MIT). No se incluye ninguna foto.
+6) donde.bin y lee.bin (lectura de envases): PP-OCRv3 (detección) y PP-OCRv4 (reconocimiento, modelo inglés: no lee tildes ni eñes) de PaddlePaddle/PaddleOCR (Baidu),
+   licencia Apache-2.0, en formato ONNX, del paquete npm paddle-ocr-onnx-models 0.2.0 (Apache-2.0). Sin cambios.
+7) Aviso (NOTICE) que acompaña a la copia de SigLIP 2 de la que se partió (de la copia original no se usa el codificador de texto en el móvil):
+   siglip2-b16 model weights
+   Source: https://huggingface.co/google/siglip2-base-patch16-224/tree/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2
+   Weight license per model card: Apache-2.0
+   Bundled LICENSE text source: https://raw.githubusercontent.com/google-research/big_vision/7f662cea36eedf97ec34719202edfe3f1953de5b/LICENSE
+   Exporter: tools/ml-export/export.py, ONNX opset 17
+   Text tower quantization: QInt8
+
+
+---------- ONNX Runtime ----------
+MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---------- Grocery Store Dataset ----------
+MIT License
+
+Copyright (c) 2019 Marcus Klasson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------- Apache 2.0 (SigLIP 2, AIY Food V1, PaddleOCR) ----------
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
