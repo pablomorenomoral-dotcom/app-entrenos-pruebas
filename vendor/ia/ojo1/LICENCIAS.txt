@@ -13,7 +13,8 @@ Todo funciona en el móvil del cliente. Nada de esta carpeta se conecta a ningú
    github.com/google-research-datasets/Nutrition5k) para estimar la cantidad. No se incluye ninguna foto de ese conjunto.
 4) ort.wasm.min.mjs y ort-wasm-simd-threaded.*: ONNX Runtime Web 1.31.1 (Microsoft), licencia MIT.
 
-5) conceptos.bin (versión 3, 23/12/2026) está afinado con fotos de comida publicadas con licencia libre. Qué se ha hecho: se calculó el vector de cada foto
+5) conceptos.bin (versión 4, 24/12/2026) está afinado con fotos de comida publicadas con licencia libre. La versión 4 suma 147 alimentos y platos
+   nuevos; a esos se les aplica la corrección media de los demás, sin fotos propias. Qué se ha hecho: se calculó el vector de cada foto
    con el modelo del punto 1 y, con esos vectores, una corrección numérica para cada alimento. El archivo no contiene ninguna
    foto: solo números. No se ha usado ninguna foto de clientes.
    conceptos.bin y la lista «escala» de conceptos.json se ofrecen con licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional
@@ -36,8 +37,13 @@ Todo funciona en el móvil del cliente. Nada de esta carpeta se conecta a ningú
      CC BY 4.0 (creativecommons.org/licenses/by/4.0/deed.es): RuinDig / Yuki Uchida, github.com/RuinDig/Galaxy-A53-5G_Food-Photos y
        github.com/RuinDig/Youshoku-Kobayashi_Tokyo-Sugamo.
      BSD de 2 cláusulas (BSD-2-Clause): AmarOk1412/Cha-Cuit (© 2022-2023 Sébastien Blin; texto al final).
-6) donde.bin y lee.bin (lectura de envases): PP-OCRv3 (detección) y PP-OCRv4 (reconocimiento, modelo inglés: no lee tildes ni eñes) de PaddlePaddle/PaddleOCR (Baidu),
-   licencia Apache-2.0, en formato ONNX, del paquete npm paddle-ocr-onnx-models 0.2.0 (Apache-2.0). Sin cambios.
+6) donde6.bin y lee6.bin (lectura de envases): PP-OCRv6 «tiny» (detección y reconocimiento) de PaddlePaddle/PaddleOCR (Baidu), licencia Apache-2.0,
+   en formato ONNX, de la copia del repositorio github.com/BobLd/RapidOcrNet (Apache-2.0). MODIFICADO para esta app (24/12/2026): se han quitado los nodos
+   «Identity», que no hacen nada, y en el reconocimiento se han dejado solo los caracteres latinos, cifras y signos (203 de 6904), para que ocupe menos.
+   Aviso (NOTICE) de RapidOcrNet que afecta a estos modelos: «The models made available are from the PaddleOCR project (Apache-2.0 license) and were
+   downloaded from https://github.com/RapidAI/RapidOCR/blob/main/python/rapidocr/default_models.yaml».
+   donde.bin y lee.bin (PP-OCRv3 y PP-OCRv4 en inglés, del paquete npm paddle-ocr-onnx-models 0.2.0, Apache-2.0, sin cambios): el lector anterior. La app ya no
+   los usa; siguen aquí por si queda abierta una versión anterior de la app.
 7) Aviso (NOTICE) que acompaña a la copia de SigLIP 2 de la que se partió (de la copia original no se usa el codificador de texto en el móvil):
    siglip2-b16 model weights
    Source: https://huggingface.co/google/siglip2-base-patch16-224/tree/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2
