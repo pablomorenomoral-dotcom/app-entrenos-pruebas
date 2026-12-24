@@ -1050,7 +1050,7 @@ body:has(.nHoja.avisos,.nHoja.llevar,.nHoja.ajustes,.nHoja.ingest) .nutUndo{visi
 .neFoto{cursor:default;text-align:center}.neFoto canvas{display:block;width:100%;max-height:230px;object-fit:contain;background:#111}.neFoto.rev{cursor:zoom-in}.neFoto.rev canvas{max-height:260px}.neFoto.rev.gr{cursor:zoom-out;overflow:auto}.neFoto.rev.gr canvas{max-height:none;width:180%;max-width:none}
 .neDi{margin:0 0 12px;line-height:1.45}.neDi b{color:#fff}
 .neNom{display:block;font-weight:600}.neNom input{display:block;width:100%;min-height:48px;margin-top:6px;padding:0 14px;border-radius:12px;border:1px solid #6b7073;background:#151719;color:var(--ink);font:17px Roboto,sans-serif}
-.neCab{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:14px 0 6px;font-weight:600}.neCab .nSeg{width:110px;margin:0}.neCab .nSeg button{min-height:44px;padding:0}
+.neCab{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:14px 0 6px;font-weight:600}.neCab .nSeg{width:190px;margin:0;grid-template-columns:1fr 1fr 1.7fr}.neRac{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px;font-weight:600}.neRac[hidden]{display:none}.neCab .nSeg button{min-height:44px;padding:0}
 .neT{border-radius:16px;border:1px solid #3b3f41;background:#262829;overflow:hidden}.neT label{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:6px 10px 6px 14px;border-bottom:1px solid #3b3f41}.neT label:last-child{border-bottom:0}.neT label.neS{padding-left:30px;color:#cfd5d7}.neT label>span:first-child{min-width:0;line-height:1.25}.neT small{display:block;color:#ffd166;font-size:13.5px}.neT small:empty{display:none}.neT label.du{background:#2b2920}.neT label.du .nfG{border-color:#c79a2e}
 .neT .nfG input{width:64px}.neT .nfG i{font-style:normal;color:#b9c0c3;min-width:30px}
 .neCu{display:flex;align-items:center;gap:8px;min-height:24px;margin:12px 0 4px;line-height:1.4}.neCu.ok{color:#7fe0ae}.neCu.ok svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6}.neCu.mal{color:#ffd166}
@@ -1320,3 +1320,5 @@ body.tutoSinDock .nFab{visibility:hidden}
 @media (min-width:1060px){.nFab{position:fixed;right:calc(50vw - 344px - 186px);bottom:90px;margin:0}.nDock{flex-direction:column;width:170px}.nDock .nAdd{justify-content:center;padding:0 10px}.nDock>button:not(.nAdd){display:flex;align-items:center;justify-content:center;min-height:46px;gap:8px}}
 #nfMas{min-height:44px}
 @media (forced-colors:active){.nDia.on .da{outline:2px solid Highlight;border-radius:50%}}
+
+.neRac .nfG i{font-style:normal}.neP100{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:rgba(120,190,255,.09);font-size:.92rem;line-height:1.45}.nuEs{margin:0 0 8px}
