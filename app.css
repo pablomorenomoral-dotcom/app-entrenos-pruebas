@@ -1140,6 +1140,7 @@ body.desliza .dslot.dest{outline:none}
 .tdest.mal{color:#f0a63c;border-color:color-mix(in srgb,#f0a63c 45%,transparent)}
 .flegal .fine .tdest{margin-right:6px}
 .tdtipos{display:grid;gap:8px;margin:6px 0 14px}
+.tdDes{border-top:1px solid var(--line);margin-top:14px;padding-top:2px}
 .tdtipos label{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer}
 .tdtipos label:has(input:checked){border-color:var(--blue)}
 .tdtipos input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--blue)}
@@ -1276,6 +1277,7 @@ img,video,canvas{-webkit-user-select:none;user-select:none}
 .momento.noche{background:rgba(120,110,255,.09);border-color:rgba(150,140,255,.3)}
 .momento>div{flex:1}.momento b{display:block;font:18px var(--brand)}.momento small{color:var(--mute);font-size:12.5px}
 .momIco{font-size:22px;width:30px;text-align:center}
+@media (max-width:379px){.momento{flex-wrap:wrap}.momento>div{flex:1 1 calc(100% - 44px)}.momento .alChip{margin-left:40px}}
 .alChip{white-space:nowrap;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;border:1px solid var(--blue);color:#bfefff;text-decoration:none;background:rgba(0,194,255,.12)}
 .alChip.off{border-color:var(--line);color:var(--mute);background:transparent;font-weight:500}
 .alCard .alFila{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}
@@ -2201,3 +2203,8 @@ button.cfi{cursor:pointer}button.cfi:disabled{cursor:default}
 @media (max-width:359px){.finHoras b{font-size:18px;white-space:nowrap}.rcEm{max-width:44%}.rcEm b{font-size:16px}.rcFt strong{font-size:19px}}
 @media (prefers-reduced-motion:reduce){.rcFiesta,.rcBar i:nth-child(3){animation:none}.rcFiesta.sale{transition:none}}
 @media (forced-colors:active){.rc.rec,.rcFin,.rcFiesta{border:2px solid Highlight}.rcI,.rcBar{forced-color-adjust:none}}
+
+/* (24/12/2026) escala de 1 a 5 en su propia línea: botones de tamaño de dedo */
+.campo.esc5{grid-template-columns:minmax(0,1fr);gap:8px}.campo.esc5 .escala{justify-content:stretch}.campo.esc5 .escala button{flex:1 1 0;width:auto;min-width:0;height:44px}
+/* casilla con algo que no es un número: en rojo y con el motivo debajo */
+input.malo{border-color:#ff6b6b!important;box-shadow:0 0 0 1px #ff6b6b}.numMal{margin:2px 0 8px;color:#ff9a9a;font-size:13.5px;line-height:1.4}

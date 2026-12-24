@@ -1328,3 +1328,6 @@ body.tutoSinDock .nFab{visibility:hidden}
 .neNf{margin:8px 0 0;position:relative}#nrvNe{margin:6px 0 0}
 /* a112: escribir o dictar lo que hay en la foto */
 .nfMasM{display:flex;flex-wrap:wrap;gap:8px}.nfDi{flex:1 1 100%;margin:4px 0 8px}.nfDi label{display:block;font-weight:600;margin:0 0 6px}.nfDi textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.4;resize:vertical;min-height:64px;margin:0 0 8px}.nfDi .btn{margin:0}
+
+/* (24/12/2026) permiso aparte de Nutrición */
+.nPerm .nChk{align-items:flex-start;margin:12px 0}.nPerm .nChk span{font-size:14.5px;line-height:1.5}.nPerm .btn{width:100%}.nut.sinPerm #nObj,.nut.sinPerm .nFab{display:none}
