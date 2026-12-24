@@ -1322,3 +1322,7 @@ body.tutoSinDock .nFab{visibility:hidden}
 @media (forced-colors:active){.nDia.on .da{outline:2px solid Highlight;border-radius:50%}}
 
 .neRac .nfG i{font-style:normal}.neP100{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:rgba(120,190,255,.09);font-size:.92rem;line-height:1.45}.nuEs{margin:0 0 8px}
+/* a107: vitaminas y minerales que pone el envase */
+.neVm{margin-top:10px}.neVm .neT{margin-bottom:10px}.neOtra{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;color:#c7cdd0;font-size:.95rem}.neOtra select{min-height:48px;min-width:0;max-width:48%;padding:0 10px;border-radius:12px;border:1px solid #6b7073;background:#151719;color:var(--ink);font:16px Roboto,sans-serif}
+.neVm .nfG input{width:62px}.neVm .neT label:not(.du) small{color:#b9c0c3}
+.neNf{margin:8px 0 0;position:relative}#nrvNe{margin:6px 0 0}
