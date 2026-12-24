@@ -1137,11 +1137,11 @@ body:has(.nHoja.avisos,.nHoja.llevar,.nHoja.ajustes,.nHoja.ingest) .nutUndo{visi
 .nGru b{min-width:0;font:600 15px/1.25 Roboto,sans-serif}.nGru small{flex:none;font-size:13.5px;color:#bfc4c0}
 .nGru .nGPl{grid-column:1/-1;gap:12px;min-height:66px;padding:10px 14px;border-color:#2f7d9b;background:radial-gradient(130% 130% at 0 0,#14506c 0,#1c3440 46%,#232625 100%)}
 .nGPl span{flex:1;min-width:0}.nGPl b{display:block;font:21px/1.15 var(--brand);color:#fff}.nGPl small{display:block;margin-top:2px;line-height:1.35;color:#cfe3ec}
-.nGPl svg,.nRowB[data-pl] svg{flex:none;width:24px;height:24px;fill:none;stroke:#7fd9f7;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.nGPl svg:last-child,.nRowB[data-pl] svg{width:18px;height:18px;stroke:#bfc4c0;stroke-width:2.2}
+.nGPl svg,.nRowB:is([data-pl],#naMt) svg{flex:none;width:24px;height:24px;fill:none;stroke:#7fd9f7;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.nGPl svg:last-child,.nRowB:is([data-pl],#naMt) svg{width:18px;height:18px;stroke:#bfc4c0;stroke-width:2.2}
 /* El título del grupo y «Volver» siguen a la vista al bajar por la lista */
 .nGruV{position:sticky;top:-16px;z-index:2;margin:0 -16px;padding:10px 16px;background:#333533;border-bottom:1px solid #444744}.nGruV h3{font:21px/1.2 var(--brand)}.nGruV+.nLista>li:first-child{border-top:0}
 /* Un plato se abre: flecha donde los alimentos llevan el + */
-.nRowB[data-pl]{display:grid;grid-template-columns:minmax(0,1fr) 46px;align-items:center}.nRowB[data-pl] svg{grid-area:1/2/3/3;justify-self:center}
+.nRowB:is([data-pl],#naMt){display:grid;grid-template-columns:minmax(0,1fr) 46px;align-items:center}.nRowB:is([data-pl],#naMt) svg{grid-area:1/2/3/3;justify-self:center}
 /* Vitaminas: nombre y cifras en una línea y la barra debajo, a todo lo ancho. Cabe con letra grande y no parte palabras */
 .nuK{margin:4px 0 8px;font-size:14px;line-height:1.45;color:#bfc4c0}
 .nuC .nuL>li,.nuD button{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;min-height:48px;padding:9px 0 10px;font-size:15.5px;line-height:1.3}
