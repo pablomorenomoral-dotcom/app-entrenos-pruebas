@@ -1,6 +1,6 @@
 # Condiciones de uso y del servicio · El hierro no miente
 
-Versión 11.7 · publicada el 26 de diciembre de 2026. Se aplica desde que la aceptas en la app; hasta entonces sigue valiendo la versión que aceptaste, que puedes pedirme. Si ya habías aceptado la versión 11, no tienes que aceptar nada: se aplica desde el 15 de enero de 2027 (el botón para desistir y lo demás que solo te favorece, desde el 26 de diciembre de 2026).
+Versión 11.7 · publicada el 26 de diciembre de 2026. Se aplica desde que la aceptas en la app; hasta entonces sigue valiendo la versión que aceptaste, que puedes pedirme.
 
 Estas condiciones explican cómo funciona mi servicio de entrenamiento online «El hierro no miente» y su app, «El camino del hierro», qué puedes esperar de mí y qué espero de ti. Léelas antes de empezar. Para usar la app marcas una sola casilla obligatoria, que contiene dos declaraciones separadas: que aceptas estas condiciones y has leído la política de privacidad (y que tienes 18 años o más), y tu consentimiento explícito para que trate tus datos de salud, imprescindible para entrenarte y aconsejarte con seguridad (la pestaña «Nutrición» es voluntaria y va aparte: te pide su propio permiso la primera vez que la abres). Aparte hay otra casilla, voluntaria, la de Claude: tu permiso para usar con tus datos la inteligencia artificial Claude. Si no la marcas, el servicio funciona igual.
 
@@ -152,7 +152,7 @@ A la atención de Pablo Moreno Moral, Avenida Carlos Haya, 204, bloque C, 2-2, 2
 
 # Política de privacidad del servicio y de la app
 
-Versión 11.7 · publicada el 26 de diciembre de 2026. Se aplica desde que la aceptas en la app; hasta entonces sigue valiendo la versión que aceptaste, que puedes pedirme. Si ya habías aceptado la versión 11, no tienes que aceptar nada: se aplica desde el 15 de enero de 2027 (el botón para desistir y lo demás que solo te favorece, desde el 26 de diciembre de 2026).
+Versión 11.7 · publicada el 26 de diciembre de 2026. Se aplica desde que la aceptas en la app; hasta entonces sigue valiendo la versión que aceptaste, que puedes pedirme.
 
 ## 1. Responsable
 
