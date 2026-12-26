@@ -13,8 +13,8 @@ Todo funciona en el móvil del cliente. Nada de esta carpeta se conecta a ningú
    github.com/google-research-datasets/Nutrition5k) para estimar la cantidad. No se incluye ninguna foto de ese conjunto.
 4) ort.wasm.min.mjs y ort-wasm-simd-threaded.*: ONNX Runtime Web 1.31.1 (Microsoft), licencia MIT.
 
-5) conceptos.bin (versión 4, 24/12/2026) está afinado con fotos de comida publicadas con licencia libre. La versión 4 suma 147 alimentos y platos
-   nuevos; a esos se les aplica la corrección media de los demás, sin fotos propias. Qué se ha hecho: se calculó el vector de cada foto
+5) conceptos.bin (versión 6, 26/12/2026) está afinado con fotos de comida publicadas con licencia libre. La versión 4 sumó 147 alimentos y platos
+   nuevos y la 6, otros 150. Qué se ha hecho: se calculó el vector de cada foto
    con el modelo del punto 1 y, con esos vectores, una corrección numérica para cada alimento. El archivo no contiene ninguna
    foto: solo números. No se ha usado ninguna foto de clientes.
    conceptos.bin y la lista «escala» de conceptos.json se ofrecen con licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional
@@ -26,6 +26,8 @@ Todo funciona en el móvil del cliente. Nada de esta carpeta se conecta a ningú
      CC BY-SA 4.0. Copia usada: github.com/RichardStoker-USDA/snapme_food_vision_eval. 1.211 fotos.
    - VLM Food Benchmark (GT_Mensa_2025). Marchetti, Capezzone, Esposito, De Spirito y Maulucci. doi.org/10.3390/nu18213582.
      github.com/Metabolic-Intelligence-Lab/vlm-food-benchmark. CC BY 4.0. 34 fotos.
+   - Wikimedia Commons: 3.202 fotos de 1.713 autores (CC0, dominio público, CC BY y CC BY-SA). La lista, con cada archivo, su autor y su licencia,
+     está en FOTOS-COMMONS.txt, en esta misma carpeta.
    - Grocery Store Dataset. Marcus Klasson, Cheng Zhang y Hedvig Kjellström. MIT (texto más abajo).
    - Recetarios publicados en GitHub:
      CC0 o dominio público (Unlicense): skoenig/kochbuch, duelafn/Cookbook, Tiliavir/rezepte, HansDeLeenheer/Recipes, gutschke/recipes,
