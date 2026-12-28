@@ -1331,3 +1331,16 @@ body.tutoSinDock .nFab{visibility:hidden}
 
 /* (24/12/2026) permiso aparte de Nutrición */
 .nPerm .nChk{align-items:flex-start;margin:12px 0}.nPerm .nChk span{font-size:14.5px;line-height:1.5}.nPerm .btn{width:100%}.nut.sinPerm #nObj,.nut.sinPerm .nFab{display:none}
+
+/* (28/12/2026) productos con marca: lo que se puede hacer si no está, y la lista de Pablo */
+.nVias{margin-top:10px}.nVias>.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:0 0 10px}.nVias>.btn svg,.nVias .nChipB svg{flex:none}
+.nNoEs{margin-top:18px}.nRowB.ocu{opacity:.55}.nRowB[aria-busy]::after{content:"Abriendo…";font-size:13px;color:#7fd9f7}
+.nRowB[data-npe]{display:grid;grid-template-columns:minmax(0,1fr) 30px;align-items:center;column-gap:8px}.nRowB[data-npe] b,.nRowB[data-npe] small{grid-column:1}.nRowB[data-npe] svg{grid-area:1/2/3/3;width:22px;height:22px;fill:none;stroke:#7fd9f7;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#nprF .neT label:not(.du) small{color:#b9c0c3}#nprF .btn{width:100%;margin-top:6px}#nplN{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:4px 0 14px}
+.msg [data-pide]{margin-top:8px;max-width:100%;text-align:left;line-height:1.3;padding:10px 14px;overflow-wrap:anywhere}.msg [data-pide]:disabled{border-style:dashed;opacity:.8}
+.msg [data-pide] svg{width:18px;height:18px;margin:0 7px 0 -2px;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}.chatpide{margin:0 0 8px;font-weight:600}
+.nModal.nAlta .mbox{height:calc(100dvh - 24px)}.nMasB{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:0 0 14px}
+#nprF .neCab .nSeg{width:112px;grid-template-columns:1fr 1fr}#nprO{width:100%;justify-content:center}#nprF .err:not(:empty){margin:4px 0 12px}
+.nPide{width:100%;margin-top:10px;justify-content:center}.nMasC{margin:14px 0 0}#nprF .err .nChipB{margin-top:8px}
+#nprF .nfG input{border:0;background:none;box-shadow:none;min-height:44px;padding:0;text-align:right}#nprF .neT label{flex-direction:row;margin:0}
+.nRac[hidden]{display:none}.nNose{margin:0 0 10px}.nDetP .err:empty{display:none}.nDetP .err{margin:0 0 8px}
