@@ -1158,11 +1158,15 @@ body.desliza .dslot.dest{outline:none}
 .lockw.conport form{position:relative;z-index:1;margin:-92px auto 0;padding:0 22px calc(30px + var(--safeB));max-width:400px;width:100%;box-sizing:border-box}
 .lockw.conport form>img{display:block;width:min(260px,76%);height:auto;margin:0 auto 10px;filter:drop-shadow(0 6px 16px rgba(0,0,0,.8))}
 .lockw.conport h1{font:32px/1.1 var(--brand);letter-spacing:.01em;margin:4px 0 2px}
+/* (02/01/2027) Al entrar, lo primero es la marca: el logo, a todo el ancho y con un halo detrás; el nombre de la app, más discreto */
+.lockw.conport :is(#fLogin,#fRec){margin-top:-132px}
+.lockw.conport :is(#fLogin,#fRec)>img{width:min(352px,100%);margin-bottom:6px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.95)) drop-shadow(0 0 26px rgba(0,148,210,.38))}
+.lockw.conport .apn{font-size:21px;letter-spacing:.05em;color:var(--steel);margin:2px 0 0}
 @media (min-width:760px){
   .lockw.conport{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(380px,1fr);align-items:center}
   .lockw.conport .portada{height:100vh;min-height:0;position:sticky;top:0}
   .lockw.conport .portada::after{background:linear-gradient(90deg,rgba(0,0,0,0) 55%,var(--bg) 100%)}
-  .lockw.conport form{margin:0 auto;padding:40px 32px}
+  .lockw.conport :is(form,#fLogin,#fRec){margin:0 auto;padding:40px 32px}
 }
 
 /* Plazos de datos (03/12/2026) */
