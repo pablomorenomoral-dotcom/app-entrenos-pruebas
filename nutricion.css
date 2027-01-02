@@ -1455,3 +1455,8 @@ body.tutoSinDock .nFab{visibility:hidden}
 /* con el móvil tumbado, la cabecera de la tienda en un renglón: la lista manda */
 @media (max-height:480px){.cTC{grid-template-columns:auto minmax(0,1fr) auto;gap:12px;padding-top:calc(6px + env(safe-area-inset-top));padding-bottom:6px}.cTC>div:first-child{max-width:34vw}.cTC h2{font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cTC p{margin-top:1px;font-size:14px}.cTC .cBar{display:none}.cTC .cTF{display:block;grid-column:2;grid-row:1}.cTF .tiFs{margin:0;padding:5px 4px}.cTC .x{grid-column:3;grid-row:1}.cPie{position:static}}
 @media (forced-colors:active){.cTi{border:1px solid}.tiF.on,.tiB.on{outline:2px solid Highlight}}
+/* a135: ver solo una sección («dónde está») */
+.seF{display:flex;align-items:center;gap:10px;margin:2px 0 8px;font:600 15px/1.25 Roboto,sans-serif;color:#cfd4d1}.seF span{flex:none}
+.seF select{flex:1;min-width:0;min-height:46px;margin:0;padding:0 12px;border:1px solid #646a67;border-radius:12px;background:#1b1d1c;color:#eef0ee;font:600 16px/1.2 Roboto,sans-serif;text-overflow:ellipsis}.seF.on select{border:2px solid #8fe1ff}.seF select:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.cTF .seF{margin:10px 0 0;color:#eef8fc}.cTF .seF select{background:#0d2733;border-color:#5b9ab8}.cTF .seF.on select{border-color:#dff5ff}
+@media (max-height:480px){.cTF{display:flex!important;align-items:center;gap:8px}.cTF:empty{display:none!important}.cTF .tiFs{flex:1;min-width:0}.cTF .seF{margin:0;flex:0 1 210px;min-width:0}.cTF .seF span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
