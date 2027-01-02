@@ -1460,3 +1460,8 @@ body.tutoSinDock .nFab{visibility:hidden}
 .seF select{flex:1;min-width:0;min-height:46px;margin:0;padding:0 12px;border:1px solid #646a67;border-radius:12px;background:#1b1d1c;color:#eef0ee;font:600 16px/1.2 Roboto,sans-serif;text-overflow:ellipsis}.seF.on select{border:2px solid #8fe1ff}.seF select:focus-visible{outline:3px solid #fff;outline-offset:1px}
 .cTF .seF{margin:10px 0 0;color:#eef8fc}.cTF .seF select{background:#0d2733;border-color:#5b9ab8}.cTF .seF.on select{border-color:#dff5ff}
 @media (max-height:480px){.cTF{display:flex!important;align-items:center;gap:8px}.cTF:empty{display:none!important}.cTF .tiFs{flex:1;min-width:0}.cTF .seF{margin:0;flex:0 1 210px;min-width:0}.cTF .seF span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+
+/* (02/01/2027) Comparar las dos IA de las fotos, en Ajustes */
+.nIaG{margin:0 0 14px;padding:0 0 14px;border-bottom:1px solid rgba(255,255,255,.14)}.nIaG .nfAvi svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.nIaG .nfAvi span{flex:1 1 180px}
+.nIaT{width:100%;border-collapse:collapse;margin:12px 0 6px;font-size:.95em}.nIaT caption{text-align:left;font-weight:700;padding:0 0 6px}.nIaT th,.nIaT td{padding:9px 6px;border-top:1px solid rgba(255,255,255,.14);text-align:left;vertical-align:top;font-weight:400}.nIaT thead th{font-weight:700;border-top:0}.nIaT thead td{border-top:0}.nIaT td:nth-child(2){font-weight:700}
+.nfPes{margin:6px 0 0}.nLink[hidden]{display:none}
