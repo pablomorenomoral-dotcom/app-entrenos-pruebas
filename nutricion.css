@@ -1413,3 +1413,45 @@ body.tutoSinDock .nFab{visibility:hidden}
 @media (min-width:700px){.nDiaH.nHero{grid-template:"d m" 1fr "d p" auto/300px minmax(0,1fr);gap:0 34px;padding:28px 30px;background:repeating-radial-gradient(circle at 180px 50%,transparent 0 5px,rgba(190,225,240,.022) 5px 6px),radial-gradient(circle at 180px 50%,rgba(0,150,215,.32),rgba(0,120,190,.09) 210px,transparent 330px),linear-gradient(180deg,#16191a,#202425)}
  .nDiaH .disco{grid-area:d;width:300px;height:300px;margin:0}.nDiaH .dNum{font-size:64px}.nDiaH .dDe{font-size:16px}.nDiaH .dQ{font-size:17px}.dEt{font-size:15px}
  .nDiaH .nMacs{grid-area:m;grid-template-columns:repeat(3,minmax(0,1fr));--d:90px;gap:12px;margin:0;align-self:center}.dProy{grid-area:p;margin:14px 0 0}.nDiaH .nMacs::before{left:-34px;right:-30px}.nMi{max-width:420px}}
+/* ===== Tiendas en la lista de la compra (a134, 02/01/2027): un tique por tienda; en fila, para ver solo lo de una ===== */
+.cTop>div{flex:1;min-width:0}.cTop .nIco{flex:none}.cIr span{min-width:0;overflow-wrap:anywhere}
+.cAvN{display:flex;min-width:0;white-space:nowrap}.cAvN b{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;font:inherit;font-weight:600}.cAvN span{flex:none}
+.cDe+.cDe{margin-top:-14px;border-top:0}
+.cDos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,138px),1fr));margin:0 0 12px;border-block:1px solid var(--hl)}.cDos button{display:flex;align-items:center;gap:10px;min-width:0;min-height:60px;padding:8px 4px;border:0;background:none;color:#f1f2f1;font:600 15px/1.25 Roboto,sans-serif;text-align:left}.cDos button+button{padding-left:12px;border-left:1px solid var(--hl)}.cDos svg{width:25px;height:25px;flex:none;fill:none;stroke:#8fe1ff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.cDos span{min-width:0;max-width:8.5em;overflow-wrap:anywhere}
+.cVer{margin:0 0 12px}.cVer .nSeg{margin:0}
+.tiFs{position:relative;display:flex;gap:8px;margin:-4px -16px 4px;padding:6px 16px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.tiFs::-webkit-scrollbar{display:none}
+.tiF,.tiB{display:inline-flex;align-items:center;gap:8px;flex:none;max-width:min(72vw,300px);min-height:44px;margin:0;padding:0 14px;border:1px solid #646a67;border-radius:999px;background:none;color:#eef0ee;font:600 15px/1.25 Roboto,sans-serif;text-align:left}
+.tiF span,.tiB span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tiF em{display:inline-flex;font:700 14.5px/1 "Roboto Condensed",sans-serif;color:#8fe1ff;font-variant-numeric:tabular-nums}.tiF em svg,.tiB svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.tiF em svg{stroke:#8bd17c}
+.tiF.on,.tiB.on{background:#dff5ff;border-color:#dff5ff;color:#04222e}.tiF.on em{color:#00486b}.tiF.on em svg{stroke:#22641a}
+.tiF.cero{border-color:#464b48;color:#b4bab6}
+.tiF:focus-visible,.tiB:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.cTi+.cTi{margin-top:10px}.cTi{padding-top:0}
+.cTiH{display:flex;align-items:center;gap:10px;margin:0;padding:11px 14px 10px;background:#1f2524;font:24px/1.15 var(--brand);font-weight:400;color:#fff}.cTiH svg{width:25px;height:25px;flex:none;fill:none;stroke:#8fe1ff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.cTiH span{flex:1;min-width:0;overflow-wrap:anywhere}
+.cTiH em{flex:none;font:600 14px/1 "Roboto Condensed",sans-serif;color:#c9ceca}.cTiH em svg,.cSec h4 em svg{width:20px;height:20px;fill:none;stroke:#8bd17c;stroke-width:3.2;vertical-align:-4px}
+.cSec h4{display:flex;align-items:center;justify-content:space-between;margin:10px 2px 2px;font:18px/1.2 var(--brand);font-weight:400;color:#8fe1ff}.cSec h4 em{font:600 13.5px "Roboto Condensed",sans-serif;color:#b9bebb}
+.cTi .cSec+.cSec{border-top-width:1px}
+.cUl{list-style:none;margin:0;padding:4px 12px 0}.cUl li:first-child{border-top:0}
+.cTk span.dos{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px}.cTk .dos b{justify-self:start}.cTk .dos em{max-width:none}.cTk small{grid-column:1/-1;font-size:13.5px;line-height:1.3;color:#b4bab6;overflow-wrap:anywhere}
+/* --- elegir, cambiar y borrar --- */
+.tiE{display:grid;gap:6px;min-width:0}.tiEt{font-size:14px;color:#c9ccc9}.tiE .err:empty{display:none}.tiE .nLink{justify-self:start;min-height:44px;font-size:14.5px}
+.tiBs,.tiId{display:flex;flex-wrap:wrap;gap:8px}.tiB{max-width:100%}.tiB.mas{border-style:dashed;border-color:#8b928e}.tiB.idea{border-style:dashed;color:#d5dad6}.tiId{margin:10px 0 2px}
+.tiNu{display:flex;gap:8px;margin-top:10px}.tiNu:first-child,.tiBs:empty+.tiNu{margin-top:0}.tiNu input,.tiEd input{flex:1;min-width:0;min-height:48px;margin:0;padding:0 12px;border:1px solid #6b716d;border-radius:12px;background:#191b1a;color:#fff;font-size:16px}.tiNu input::placeholder{color:#9aa19d;opacity:1}.tiNu .nIco{width:48px;height:48px;flex:none;border-color:#1f9bd3;background:linear-gradient(180deg,#0f78ad,#0a5680);color:#fff}
+.tiEd{list-style:none;display:grid;gap:8px;margin:0 0 10px;padding:0}.tiEd li{display:flex;align-items:center;gap:8px;min-width:0}.tiEd .nIco{width:48px;height:48px;flex:none;color:#ffb4a8}
+.tiEd .tiBo{flex-wrap:wrap;padding:10px 12px 12px;border:1px solid #8a564f;border-radius:12px;background:#2b2120}.tiBo p{flex:1 1 100%;margin:0;line-height:1.4;overflow-wrap:anywhere}
+.repar>.fine{margin:0 0 4px}.repar .dcP[hidden]{display:none}.repar .dcS{display:flex;align-items:center;justify-content:space-between;gap:10px}.repar .dcS .nLink{justify-content:center;min-width:44px;min-height:44px;padding:0 4px;font:600 14.5px Roboto,sans-serif}.repar .dcL:empty{display:none}
+/* al repartir, las tiendas van en una fila que se queda arriba: se cambia de una a otra sin subir */
+.repar .tiE.tiFi{display:contents}.repar .tiFi .tiBs{position:sticky;top:-16px;z-index:2;flex-wrap:nowrap;margin:0 -16px;padding:8px 16px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;background:#282c2d;box-shadow:0 8px 10px -8px rgba(0,0,0,.55)}.repar .tiFi .tiBs::-webkit-scrollbar{display:none}.repar .tiFi .tiB{max-width:min(72vw,300px)}.repar .tiFi .nLink{margin:2px 0 -4px}
+/* --- en la tienda --- */
+.cTC h2{overflow-wrap:anywhere}
+.cTienda .cTq{margin:0;padding:0;border-radius:0;background:none;-webkit-mask:none;mask:none}
+.cTF{grid-column:1/-1;min-width:0}.cTF:empty{display:none}.cTF .tiFs{margin:0 -14px -8px;padding:6px 14px}.cTF .tiF{min-height:46px;border-color:#5b9ab8;color:#eef8fc}.cTF .tiF em{color:#a9e4fb}.cTF .tiF.on{border-color:#dff5ff;color:#04222e}.cTF .tiF.on em{color:#00486b}
+.cTienda .cTiH{padding:13px 16px 12px;background:#d5e3e9;color:#0c2a37;font-size:25px}.cTienda .cTiH svg{stroke:#005379}.cTienda .cTiH em{font-size:15px;color:#33474f}.cTienda .cTiH em svg,.cTienda .cSec h4 em svg{stroke:#2c7a22}
+.cTienda .cSec h4{margin-top:14px;font-size:21px;color:#005379}.cTienda .cSec h4 em{font-size:15px;color:#4a5256}.cTienda .cUl{padding:4px 14px 0}.cTienda .cTi+.cTi{margin-top:18px}
+.cTienda .cTk small{font-size:16px;color:#4a5256}.cTienda .cRow.ok .cTk small{color:#59625f}
+@media (min-width:600px){.cDos span{max-width:none}}
+@media (min-width:700px){.cVer .tiFs{margin-left:0;margin-right:0;padding-left:0;padding-right:0;flex-wrap:wrap}}
+@media (max-width:360px){.cVer .nSeg.npS button{padding:0 6px;font-size:13px}.cTiH{font-size:22px}.cTF .tiFs{margin-left:-10px;margin-right:-8px;padding-left:10px;padding-right:8px}}
+/* con el móvil tumbado, la cabecera de la tienda en un renglón: la lista manda */
+@media (max-height:480px){.cTC{grid-template-columns:auto minmax(0,1fr) auto;gap:12px;padding-top:calc(6px + env(safe-area-inset-top));padding-bottom:6px}.cTC>div:first-child{max-width:34vw}.cTC h2{font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cTC p{margin-top:1px;font-size:14px}.cTC .cBar{display:none}.cTC .cTF{display:block;grid-column:2;grid-row:1}.cTF .tiFs{margin:0;padding:5px 4px}.cTC .x{grid-column:3;grid-row:1}.cPie{position:static}}
+@media (forced-colors:active){.cTi{border:1px solid}.tiF.on,.tiB.on{outline:2px solid Highlight}}
